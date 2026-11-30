@@ -1,9 +1,13 @@
 ;Compilation flags
+midSquareEnable = 1
+lfsr8enable = 1
+lfsr16enable = 1
 ressedAfter = 256 ;pulled random values
-reseedSidEnable = 0
-reseedJoystickEnable = 1
+reseedSidEnable = 1
+reseedJoystickEnable = 0
 
-* = $0801           ; Standard BASIC start memory for C64 ($0801 is 2049)
+
+*=$0801           ; Standard BASIC start memory for C64 ($0801 is 2049)
 ; --- BAS1IC Upstart Stub (10 SYS 2061) ---
     !16 next_line   ; Pointer to next line
     !16 10          ; Line number 10
@@ -107,6 +111,11 @@ next_line:
     adc .accumulative+.currentByte
     sta .accumulator+.currentByte
   }
+}
+
+!macro lsl16 .addr {
+  asl .addr
+  rol .addr+1
 }
 
 !macro mul8816 .factor1addr, .factor2addr, .resultLow, .resultHigh {
@@ -322,7 +331,8 @@ r1 = $fc
 r2 = $fd
 r3 = $fe
 midSqState = $cfff
-lfsrState = $cffe
+lfsr8state = $cffe
+lfsr16state = $cffc
 
 *=$080d
 ;Setup sid voice 3 for random number generation (seeding)
@@ -361,14 +371,24 @@ sta vicMemoryPointersRegister
 reseedSid:
 !if reseedSidEnable == 1 {
   +mov midSqState, sidVoice3ValueRegister
-  +mov lfsrState, midSqState
+  +mov lfsr8state, midSqState
+  +mov lfsr16state, sidVoice3ValueRegister ;low byte of the 16 bit state from the first noise read
+  lda sidVoice3ValueRegister ;high byte from a second noise read
+  eor lfsr16state
+  ora #$80 ;an all zero state is a fixed point of every lfsr, so pin bit 15
+  sta lfsr16state+1
   jmp apploop
 }
 
 !if reseedJoystickEnable == 1 {
 reseedJoystick:
   +mov midSqState, ciaJoystick2register
-  +mov lfsrState, ciaJoystick2register
+  +mov lfsr8state, ciaJoystick2register
+  +mov lfsr16state, ciaJoystick2register
+  lda ciaJoystick2register
+  eor lfsr16state
+  ora #$80 ;keep the state non zero
+  sta lfsr16state+1
   jmp apploop
 }
 
@@ -378,7 +398,6 @@ ldx #0; currentIteration
 ldy #0
 
 interrationLoop:
-
 !if reseedJoystickEnable == 1 {
 ;Display current joystick state
   lda ciaJoystick2register
@@ -389,23 +408,38 @@ sta screen, x
 lda kernelTextColorRegister
 sta colorRam, x
 
-;Call and display random middle square
-jsr randomMidSquare
-lda midSqState
-sta screen+256, x
-lda kernelTextColorRegister
-clc
-adc #16/4
-sta colorRam+256, x
+;Call and display middle square
+!if midSquareEnable == 1 {
+  jsr randomMidSquare
+  lda midSqState
+  sta screen+256, x
+  lda kernelTextColorRegister
+  clc
+  adc #16/4
+  sta colorRam +256, x
+}
 
-;Call and display random linear feedback shift register
-jsr randomLfsr
-lda lfsrState
-sta screen+512, x
-lda kernelTextColorRegister
-clc
-adc #2*16/4
-sta colorRam+512, x
+;Call and display 8bit linear feedback shift register
+!if lfsr8enable == 1 {
+  jsr randomLfsr8
+  lda lfsr8state
+  sta screen+512, x
+  lda kernelTextColorRegister
+  clc
+  adc #2*16/4
+  sta colorRam+512, x
+}
+
+;Call and display 16bit linear feedback shift register
+!if lfsr16enable == 1 {
+  jsr randomLfsr16
+  lda lfsr16state
+  sta screen+768, x
+  lda kernelTextColorRegister
+  clc
+  adc #3*16/4
+  sta colorRam+768, x
+}
 
 ;Next Round
 inx
@@ -437,17 +471,39 @@ sta midSqState ;Store the result of this iteration for the next iteration
 plp
 rts
 
-randomLfsr: ;Simulates a shift register with bit 6 and 7 connected to the inputs of a xor gate and the output of the gate connected to the input of the shift register
+randomLfsr8: ;Simulates a 8 bit shift register with bit 6 and 7 connected to the inputs of a xor gate and the output of the gate connected to the input of the shift register
 php
-lda lfsrState ;Take the value of the previous stage
+lda lfsr8state ;Take the value of the previous stage
 +tst 7 ;If bit 7 of the previous stage is 1 then load 1 into the accumulator. The equivalent of wiring bit 7 of the lsfr to the first input of the xor gate
 sta r0
-lda lfsrState
+lda lfsr8state
 +tst 6 ;Perform the same test as above, The equivalent of wiring bit 6 of the lsfr to the second input of the xor gate
 eor r0 ;Perform the xor operation
-asl lfsrState ;Logically shift the shift register left. Logical shift leaves a zero in the rightmost bit. 
-ora lfsrState ;Replace that zero with the result of the xor operation. The equivalent of wiring the output of the xor gate to the input of the lsfr
-sta lfsrState ;Store the result of this interration for the next iteration.
+asl lfsr8state ;Logically shift the shift register left. Logical shift leaves a zero in the rightmost bit. 
+ora lfsr8state ;Replace that zero with the result of the xor operation. The equivalent of wiring the output of the xor gate to the input of the lsfr
+sta lfsr8state ;Store the result of this interration for the next iteration.
+plp
+rts
+
+randomLfsr16: ;Simulates a 16 bit shift register with bits 10, 12, 13 and 15 wired through xor gates back to the input. Taps 15 and 14 alone only realise x^16+x+1, which loops after 255 steps; these four taps realise the primitive polynomial x^16+x^5+x^3+x^2+1 and run through all 65535 non zero states.
+php
+lda lfsr16state+1
++tst 7 ;bit 15
+sta r0
+lda lfsr16state+1
++tst 5 ;bit 13
+eor r0
+sta r0
+lda lfsr16state+1
++tst 4 ;bit 12
+eor r0
+sta r0
+lda lfsr16state+1
++tst 2 ;bit 10
+eor r0 ;the feedback bit for the next stage
++lsl16 lfsr16state ;Shift the 16 bit register left. Logical shift leaves a zero in the rightmost bit.
+ora lfsr16state ;Replace that zero with the feedback bit
+sta lfsr16state
 plp
 rts
 
