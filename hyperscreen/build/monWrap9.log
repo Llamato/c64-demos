@@ -1,0 +1,2855 @@
+BREAK: 1  C:$1150  (Stop on exec)
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12344048
+ERROR -- Wrong syntax:
+  clear 1
+        ^
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12363702
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12383359
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12403016
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12422670
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12442327
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12461984
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12481638
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12501295
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12520952
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12540606
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12560263
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12579920
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12599574
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12619231
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12638888
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12658542
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12678199
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12697856
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12717510
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12737167
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12756824
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12776478
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12796135
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12815790
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12835447
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12855104
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12874758
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12894415
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12914072
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12933726
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12953383
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12973040
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   12992694
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13012351
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13032008
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13051662
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13071319
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13090976
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13110630
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13130287
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13149944
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13169598
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13189255
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13208912
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13228566
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13248223
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13267880
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13287535
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13307192
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13326846
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13346503
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13366160
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13385814
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13405471
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13425128
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13444782
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13464439
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13484096
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13503750
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13523407
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13543064
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13562718
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13582375
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13602032
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13621686
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13641343
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13661000
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13680654
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13700311
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13719968
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13739622
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13759280
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13778934
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13798591
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13818248
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13837902
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13857559
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13877216
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13896870
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13916527
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13936184
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13955838
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13975495
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   13995152
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14014806
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14034463
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14054120
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14073774
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14093431
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14113088
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14132742
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14152399
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14172056
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14191710
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14211367
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14231022
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14250679
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14270336
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14289990
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14309647
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14329304
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14348958
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14368615
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14388272
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14407926
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14427583
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14447240
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14466894
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14486551
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14506208
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14525862
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14545519
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14565176
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14584830
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14604487
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14624144
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14643798
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14663455
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14683112
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14702767
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14722424
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14742078
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14761735
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14781392
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14801046
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14820703
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14840360
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14860014
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14879671
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14899328
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14918982
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14938639
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14958296
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14977950
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   14997607
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15017264
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15036918
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15056575
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15076232
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15095886
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15115543
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15135200
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15154854
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15174512
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15194168
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15213824
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15233480
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15253136
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15272792
+>C:d001  33 00 00 00  00 00 00 00   3
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  33 00 00 00  00 00 00 00   3
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  33 00 00 00  00 00 00 00   3
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15292448
+>C:d001  32 00 00 00  00 00 00 00   2
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  32 00 00 00  00 00 00 00   2
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  32 00 00 00  00 00 00 00   2
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15312104
+>C:d001  31 00 00 00  00 00 00 00   1
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  31 00 00 00  00 00 00 00   1
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  31 00 00 00  00 00 00 00   1
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15331760
+>C:d001  30 00 00 00  00 00 00 00   0
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  30 00 00 00  00 00 00 00   0
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  30 00 00 00  00 00 00 00   0
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15351416
+>C:d001  2f 00 00 00  00 00 00 00   /
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  2f 00 00 00  00 00 00 00   /
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  2f 00 00 00  00 00 00 00   /
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15371072
+>C:d001  2e 00 00 00  00 00 00 00   .
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  2e 00 00 00  00 00 00 00   .
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  2e 00 00 00  00 00 00 00   .
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15390728
+>C:d001  2d 00 00 00  00 00 00 00   -
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  2d 00 00 00  00 00 00 00   -
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  2d 00 00 00  00 00 00 00   -
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15410384
+>C:d001  2c 00 00 00  00 00 00 00   ,
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  2c 00 00 00  00 00 00 00   ,
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  2c 00 00 00  00 00 00 00   ,
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15430040
+>C:d001  2b 00 00 00  00 00 00 00   +
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  2b 00 00 00  00 00 00 00   +
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  2b 00 00 00  00 00 00 00   +
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15449696
+>C:d001  2a 00 00 00  00 00 00 00   *
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  2a 00 00 00  00 00 00 00   *
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  2a 00 00 00  00 00 00 00   *
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15469352
+>C:d001  29 00 00 00  00 00 00 00   )
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  29 00 00 00  00 00 00 00   )
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  29 00 00 00  00 00 00 00   )
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15489008
+>C:d001  28 00 00 00  00 00 00 00   (
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  28 00 00 00  00 00 00 00   (
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  28 00 00 00  00 00 00 00   (
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15508664
+>C:d001  27 00 00 00  00 00 00 00   '
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  27 00 00 00  00 00 00 00   '
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  27 00 00 00  00 00 00 00   '
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15528320
+>C:d001  26 00 00 00  00 00 00 00   &
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  26 00 00 00  00 00 00 00   &
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  26 00 00 00  00 00 00 00   &
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15547976
+>C:d001  25 00 00 00  00 00 00 00   %
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  25 00 00 00  00 00 00 00   %
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  25 00 00 00  00 00 00 00   %
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15567632
+>C:d001  24 00 00 00  00 00 00 00   $
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  24 00 00 00  00 00 00 00   $
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  24 00 00 00  00 00 00 00   $
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15587288
+>C:d001  23 00 00 00  00 00 00 00   #
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  23 00 00 00  00 00 00 00   #
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  23 00 00 00  00 00 00 00   #
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15606944
+>C:d001  22 00 00 00  00 00 00 00   "
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  22 00 00 00  00 00 00 00   "
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  22 00 00 00  00 00 00 00   "
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15626600
+>C:d001  21 00 00 00  00 00 00 00   !
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  21 00 00 00  00 00 00 00   !
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  21 00 00 00  00 00 00 00   !
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15646254
+>C:d001  20 00 00 00  00 00 00 00    
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  20 00 00 00  00 00 00 00    
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  20 00 00 00  00 00 00 00    
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15665910
+>C:d001  1f 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  1f 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  1f 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15685566
+>C:d001  1e 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  1e 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  1e 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15705222
+>C:d001  1d 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  1d 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  1d 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15724878
+>C:d001  1c 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  1c 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  1c 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15744534
+>C:d001  1b 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  1b 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  1b 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15764190
+>C:d001  1a 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  1a 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  1a 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15783846
+>C:d001  19 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  19 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  19 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15803502
+>C:d001  18 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  18 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  18 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15823158
+>C:d001  17 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  17 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  17 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15842814
+>C:d001  16 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  16 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  16 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15862470
+>C:d001  15 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  15 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  15 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15882126
+>C:d001  14 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  14 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  14 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15901782
+>C:d001  13 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  13 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  13 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15921438
+>C:d001  12 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  12 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  12 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15941094
+>C:d001  11 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  11 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  11 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15960750
+>C:d001  10 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  10 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  10 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   15980406
+>C:d001  0f 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  0f 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  0f 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16000062
+>C:d001  0e 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  0e 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  0e 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16019718
+>C:d001  0d 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  0d 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  0d 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16039374
+>C:d001  0c 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  0c 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  0c 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16059030
+>C:d001  0b 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  0b 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  0b 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16078686
+>C:d001  0a 00 00 00  00 00 00 00   
+
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  0a 00 00 00  00 00 00 00   
+
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  0a 00 00 00  00 00 00 00   
+
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16098342
+>C:d001  09 00 00 00  00 00 00 00   	
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  09 00 00 00  00 00 00 00   	
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  09 00 00 00  00 00 00 00   	
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16118000
+>C:d001  08 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  08 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  08 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16137656
+>C:d001  07 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  07 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  07 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16157312
+>C:d001  06 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  06 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  06 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16176968
+>C:d001  05 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  05 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  05 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16196624
+>C:d001  04 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  04 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  04 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16216280
+>C:d001  03 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  03 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  03 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16235936
+>C:d001  02 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  02 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  02 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16255592
+>C:d001  01 00 00 00  00 00 00 00   
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  00 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  01 00 00 00  00 00 00 00   
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  00 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  01 00 00 00  00 00 00 00   
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  00 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16275247
+>C:d001  ff 00 00 00  00 00 00 00   ÿ
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  ff 00 00 00  00 00 00 00   ÿ
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  ff 00 00 00  00 00 00 00   ÿ
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16294904
+>C:d001  fe 00 00 00  00 00 00 00   þ
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  fe 00 00 00  00 00 00 00   þ
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  fe 00 00 00  00 00 00 00   þ
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16314558
+>C:d001  fd 00 00 00  00 00 00 00   ý
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  fd 00 00 00  00 00 00 00   ý
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  fd 00 00 00  00 00 00 00   ý
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16334215
+>C:d001  fc 00 00 00  00 00 00 00   ü
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  fc 00 00 00  00 00 00 00   ü
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  fc 00 00 00  00 00 00 00   ü
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16353872
+>C:d001  fb 00 00 00  00 00 00 00   û
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  fb 00 00 00  00 00 00 00   û
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  fb 00 00 00  00 00 00 00   û
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16373526
+>C:d001  fa 00 00 00  00 00 00 00   ú
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  fa 00 00 00  00 00 00 00   ú
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  fa 00 00 00  00 00 00 00   ú
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16393183
+>C:d001  f9 00 00 00  00 00 00 00   ù
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  f9 00 00 00  00 00 00 00   ù
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  f9 00 00 00  00 00 00 00   ù
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16412840
+>C:d001  f8 00 00 00  00 00 00 00   ø
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  f8 00 00 00  00 00 00 00   ø
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  f8 00 00 00  00 00 00 00   ø
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16432494
+>C:d001  f7 00 00 00  00 00 00 00   ÷
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  f7 00 00 00  00 00 00 00   ÷
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  f7 00 00 00  00 00 00 00   ÷
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16452151
+>C:d001  f6 00 00 00  00 00 00 00   ö
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  f6 00 00 00  00 00 00 00   ö
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  f6 00 00 00  00 00 00 00   ö
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16471808
+>C:d001  f5 00 00 00  00 00 00 00   õ
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  f5 00 00 00  00 00 00 00   õ
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  f5 00 00 00  00 00 00 00   õ
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16491462
+>C:d001  f4 00 00 00  00 00 00 00   ô
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  f4 00 00 00  00 00 00 00   ô
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  f4 00 00 00  00 00 00 00   ô
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16511119
+>C:d001  f3 00 00 00  00 00 00 00   ó
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  f3 00 00 00  00 00 00 00   ó
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  f3 00 00 00  00 00 00 00   ó
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16530776
+>C:d001  f2 00 00 00  00 00 00 00   ò
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  f2 00 00 00  00 00 00 00   ò
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  f2 00 00 00  00 00 00 00   ò
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16550430
+>C:d001  f1 00 00 00  00 00 00 00   ñ
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  f1 00 00 00  00 00 00 00   ñ
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  f1 00 00 00  00 00 00 00   ñ
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16570087
+>C:d001  f0 00 00 00  00 00 00 00   ð
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  f0 00 00 00  00 00 00 00   ð
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  f0 00 00 00  00 00 00 00   ð
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16589742
+>C:d001  ef 00 00 00  00 00 00 00   ï
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  ef 00 00 00  00 00 00 00   ï
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  ef 00 00 00  00 00 00 00   ï
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16609398
+>C:d001  ee 00 00 00  00 00 00 00   î
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  ee 00 00 00  00 00 00 00   î
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  ee 00 00 00  00 00 00 00   î
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16629055
+>C:d001  ed 00 00 00  00 00 00 00   í
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  ed 00 00 00  00 00 00 00   í
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  ed 00 00 00  00 00 00 00   í
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16648712
+>C:d001  ec 00 00 00  00 00 00 00   ì
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  ec 00 00 00  00 00 00 00   ì
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  ec 00 00 00  00 00 00 00   ì
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16668366
+>C:d001  eb 00 00 00  00 00 00 00   ë
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  eb 00 00 00  00 00 00 00   ë
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  eb 00 00 00  00 00 00 00   ë
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16688023
+>C:d001  ea 00 00 00  00 00 00 00   ê
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  ea 00 00 00  00 00 00 00   ê
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  ea 00 00 00  00 00 00 00   ê
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16707680
+>C:d001  e9 00 00 00  00 00 00 00   é
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  e9 00 00 00  00 00 00 00   é
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  e9 00 00 00  00 00 00 00   é
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16727334
+>C:d001  e8 00 00 00  00 00 00 00   è
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  e8 00 00 00  00 00 00 00   è
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  e8 00 00 00  00 00 00 00   è
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16746991
+>C:d001  e7 00 00 00  00 00 00 00   ç
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  e7 00 00 00  00 00 00 00   ç
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  e7 00 00 00  00 00 00 00   ç
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16766648
+>C:d001  e6 00 00 00  00 00 00 00   æ
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  e6 00 00 00  00 00 00 00   æ
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  e6 00 00 00  00 00 00 00   æ
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16786302
+>C:d001  e5 00 00 00  00 00 00 00   å
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  e5 00 00 00  00 00 00 00   å
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  e5 00 00 00  00 00 00 00   å
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16805959
+>C:d001  e4 00 00 00  00 00 00 00   ä
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  e4 00 00 00  00 00 00 00   ä
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  e4 00 00 00  00 00 00 00   ä
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16825616
+>C:d001  e3 00 00 00  00 00 00 00   ã
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  e3 00 00 00  00 00 00 00   ã
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  e3 00 00 00  00 00 00 00   ã
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16845270
+>C:d001  e2 00 00 00  00 00 00 00   â
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  e2 00 00 00  00 00 00 00   â
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  e2 00 00 00  00 00 00 00   â
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16864927
+>C:d001  e1 00 00 00  00 00 00 00   á
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  e1 00 00 00  00 00 00 00   á
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  e1 00 00 00  00 00 00 00   á
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16884584
+>C:d001  e0 00 00 00  00 00 00 00   à
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  e0 00 00 00  00 00 00 00   à
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  e0 00 00 00  00 00 00 00   à
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16904238
+>C:d001  df 00 00 00  00 00 00 00   ß
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  df 00 00 00  00 00 00 00   ß
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  df 00 00 00  00 00 00 00   ß
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16923895
+>C:d001  de 00 00 00  00 00 00 00   Þ
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  de 00 00 00  00 00 00 00   Þ
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  de 00 00 00  00 00 00 00   Þ
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16943552
+>C:d001  dd 00 00 00  00 00 00 00   Ý
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  dd 00 00 00  00 00 00 00   Ý
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  dd 00 00 00  00 00 00 00   Ý
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16963206
+>C:d001  dc 00 00 00  00 00 00 00   Ü
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  dc 00 00 00  00 00 00 00   Ü
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  dc 00 00 00  00 00 00 00   Ü
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   16982863
+>C:d001  db 00 00 00  00 00 00 00   Û
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  db 00 00 00  00 00 00 00   Û
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  db 00 00 00  00 00 00 00   Û
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   17002520
+>C:d001  da 00 00 00  00 00 00 00   Ú
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  da 00 00 00  00 00 00 00   Ú
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  da 00 00 00  00 00 00 00   Ú
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   17022174
+>C:d001  d9 00 00 00  00 00 00 00   Ù
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  d9 00 00 00  00 00 00 00   Ù
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  d9 00 00 00  00 00 00 00   Ù
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   17041831
+>C:d001  d8 00 00 00  00 00 00 00   Ø
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  d8 00 00 00  00 00 00 00   Ø
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  d8 00 00 00  00 00 00 00   Ø
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   17061486
+>C:d001  d7 00 00 00  00 00 00 00   ×
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  d7 00 00 00  00 00 00 00   ×
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  d7 00 00 00  00 00 00 00   ×
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   17081143
+>C:d001  d6 00 00 00  00 00 00 00   Ö
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  d6 00 00 00  00 00 00 00   Ö
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  d6 00 00 00  00 00 00 00   Ö
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   17100800
+>C:d001  d5 00 00 00  00 00 00 00   Õ
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  d5 00 00 00  00 00 00 00   Õ
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  d5 00 00 00  00 00 00 00   Õ
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   17120454
+>C:d001  d4 00 00 00  00 00 00 00   Ô
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  d4 00 00 00  00 00 00 00   Ô
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  d4 00 00 00  00 00 00 00   Ô
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   17140111
+>C:d001  d3 00 00 00  00 00 00 00   Ó
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  d3 00 00 00  00 00 00 00   Ó
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  d3 00 00 00  00 00 00 00   Ó
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   17159768
+>C:d001  d2 00 00 00  00 00 00 00   Ò
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  d2 00 00 00  00 00 00 00   Ò
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  d2 00 00 00  00 00 00 00   Ò
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   17179422
+>C:d001  d1 00 00 00  00 00 00 00   Ñ
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  d1 00 00 00  00 00 00 00   Ñ
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  d1 00 00 00  00 00 00 00   Ñ
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   17199079
+>C:d001  d0 00 00 00  00 00 00 00   Ð
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  d0 00 00 00  00 00 00 00   Ð
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  d0 00 00 00  00 00 00 00   Ð
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  17/$11
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   17218736
+>C:d001  cf 00 00 00  00 00 00 00   Ï
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  cf 00 00 00  00 00 00 00   Ï
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  cf 00 00 00  00 00 00 00   Ï
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  15/$0f
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   17238390
+>C:d001  ce 00 00 00  00 00 00 00   Î
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  ce 00 00 00  00 00 00 00   Î
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  ce 00 00 00  00 00 00 00   Î
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 1150)    1/$001,  16/$10
+.C:1150  C6 FD       DEC $FD        - A:01 X:F0 Y:28 SP:ee ..-..IZC   17258047
+>C:d001  cd 00 00 00  00 00 00 00   Í
+>C:d009  00 00 00 00  00 00 00 00   
+>C:d011  1b 01 00 00  01 c8 00 15   È
+>C:d019  72 f1 00 00  00 00 01 fb   rñû
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d029  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d031  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d039  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d041  cd 00 00 00  00 00 00 00   Í
+>C:d049  00 00 00 00  00 00 00 00   
+>C:d051  1b 01 00 00  01 c8 00 15   È
+>C:d059  72 f1 00 00  00 00 01 fb   rñû
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d069  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d071  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ
+>C:d079  ff ff ff ff  ff ff ff a0   ÿÿÿÿÿÿÿ 
+>C:d081  cd 00 00 00  00 00 00 00   Í
+>C:d089  00 00 00 00  00 00 00 00   
+>C:d091  1b 01 00 00  01 c8 00 15   È
+>C:d099  72 f1 00 00  00 00 01 fb   rñû
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2   þñòóôð÷ò
+>C:d0a9  f3 f4 f5 f6  f7 fc ff ff   óôõö÷üÿÿ
+>C:d0b1  ff ff ff ff  ff ff ff ff   ÿÿÿÿÿÿÿÿ

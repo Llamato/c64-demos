@@ -1,0 +1,10 @@
+break 112d
+g $1000
+clear 1
+m $fd $fd
+m $ff $ff
+m $d015 $d015
+step 6
+m $d015 $d015
+m $d012 $d012
+quit

@@ -1,0 +1,2239 @@
+BREAK: 1  C:$115a  (Stop on exec)
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12418925
+ERROR -- Wrong syntax:
+  clear 1
+        ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12438582
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12458239
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12477893
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12497550
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12517207
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12536861
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12556518
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12576175
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12595829
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12615486
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12635143
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12654797
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12674454
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12694111
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12713765
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12733422
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12753079
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12772733
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12792390
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12812047
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12831701
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12851358
+#1 (Stop on  exec 115a)  254/$0fe,  14/$0e
+.C:115a  C6 FD       DEC $FD        - A:AA X:01 Y:28 SP:ee N.-..I..   12871040
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12890670
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12910327
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12929981
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12949638
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12969295
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12988949
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13008606
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13028263
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13047917
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13067574
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13087231
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13106885
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13126542
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13146199
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13165853
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13185510
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13205167
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13224821
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13244478
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13264135
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13283789
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13303446
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13323103
+#1 (Stop on  exec 115a)  254/$0fe,  12/$0c
+.C:115a  C6 FD       DEC $FD        - A:55 X:02 Y:28 SP:ee N.-..I..   13342782
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13362415
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13382069
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13401726
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13421383
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13441037
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13460694
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13480351
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13500005
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13519662
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13539319
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13558973
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13578630
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13598287
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13617941
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13637598
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13657255
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13676909
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13696566
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13716223
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13735877
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13755534
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13775191
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13794845
+#1 (Stop on  exec 115a)  254/$0fe,  13/$0d
+.C:115a  C6 FD       DEC $FD        - A:F0 X:03 Y:28 SP:ee N.-..I..   13814527
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13834157
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13853814
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13873471
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13893125
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13912782
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13932439
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13952093
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13971750
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13991407
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14011061
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14030718
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14050375
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14070029
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14089686
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14109343
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14128997
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14148654
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14168311
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14187965
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14207622
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14227279
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14246933
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14266590
+#1 (Stop on  exec 115a)  254/$0fe,  14/$0e
+.C:115a  C6 FD       DEC $FD        - A:0F X:04 Y:28 SP:ee N.-..I..   14286272
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14305902
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14325559
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14345213
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14364870
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14384527
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14404181
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14423838
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14443495
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14463149
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14482806
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14502463
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14522117
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14541774
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14561431
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14581085
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14600742
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14620399
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14640053
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14659710
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14679367
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14699021
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14718678
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14738335
+#1 (Stop on  exec 115a)  254/$0fe,  12/$0c
+.C:115a  C6 FD       DEC $FD        - A:CC X:05 Y:28 SP:ee N.-..I..   14758014
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14777647
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14797301
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14816958
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14836615
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14856269
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14875926
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14895583
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14915237
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14934894
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14954551
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14974205
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14993862
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15013519
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15033173
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15052830
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15072487
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15092141
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15111798
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15131455
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15151109
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15170766
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15190423
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15210077
+#1 (Stop on  exec 115a)  254/$0fe,  13/$0d
+.C:115a  C6 FD       DEC $FD        - A:33 X:06 Y:28 SP:ee N.-..I..   15229759
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15249389
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15269047
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15288702
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15308357
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15328015
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15347670
+>C:d001  33 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   3
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  33 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   3
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  33 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   3
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  33 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   3
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  33 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   3
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15367325
+>C:d001  32 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   2
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  32 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   2
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  32 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   2
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  32 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   2
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  32 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   2
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15386983
+>C:d001  31 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   1
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  31 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   1
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  31 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   1
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  31 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   1
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  31 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   1
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15406638
+>C:d001  30 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   0
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  30 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   0
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  30 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   0
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  30 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   0
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  30 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   0
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15426293
+>C:d001  2f 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   /
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  2f 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   /
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  2f 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   /
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  2f 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   /
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  2f 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   /
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15445951
+>C:d001  2e 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   .
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  2e 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   .
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  2e 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   .
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  2e 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   .
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  2e 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   .
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15465606
+>C:d001  2d 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   -
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  2d 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   -
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  2d 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   -
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  2d 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   -
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  2d 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   -
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15485261
+>C:d001  2c 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ,
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  2c 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ,
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  2c 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ,
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  2c 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ,
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  2c 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ,
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15504919
+>C:d001  2b 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   +
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  2b 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   +
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  2b 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   +
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  2b 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   +
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  2b 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   +
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15524574
+>C:d001  2a 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   *
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  2a 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   *
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  2a 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   *
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  2a 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   *
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  2a 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   *
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15544229
+>C:d001  29 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   )
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  29 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   )
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  29 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   )
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  29 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   )
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  29 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   )
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15563887
+>C:d001  28 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   (
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  28 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   (
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  28 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   (
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  28 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   (
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  28 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   (
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15583542
+>C:d001  27 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   '
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  27 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   '
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  27 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   '
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  27 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   '
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  27 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   '
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15603197
+>C:d001  26 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   &
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  26 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   &
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  26 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   &
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  26 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   &
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  26 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   &
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15622855
+>C:d001  25 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   %
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  25 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   %
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  25 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   %
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  25 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   %
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  25 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   %
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15642510
+>C:d001  24 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   $
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  24 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   $
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  24 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   $
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  24 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   $
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  24 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   $
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15662165
+>C:d001  23 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   #
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  23 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   #
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  23 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   #
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  23 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   #
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  23 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   #
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15681823
+>C:d001  22 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   "
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  22 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   "
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  22 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   "
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  22 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   "
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  22 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   "
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  254/$0fe,  13/$0d
+.C:115a  C6 FD       DEC $FD        - A:FF X:07 Y:28 SP:ee N.-..I..   15701503
+>C:d001  21 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   !
+>C:d011  1b fe 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   ю»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  21 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   !
+>C:d051  1b fe 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   ю»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  21 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   !
+>C:d091  1b fe 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   ю»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  21 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   !
+>C:d0d1  1b fe 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   ю»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  21 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   !
+>C:d111  1b fe 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   ю»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15721134
+>C:d001  20 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00    
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  20 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00    
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  20 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00    
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  20 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00    
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  20 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00    
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15740789
+>C:d001  1f 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  1f 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  1f 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  1f 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  1f 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15760447
+>C:d001  1e 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  1e 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  1e 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  1e 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  1e 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15780102
+>C:d001  1d 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  1d 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  1d 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  1d 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  1d 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15799757
+>C:d001  1c 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  1c 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  1c 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  1c 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  1c 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15819415
+>C:d001  1b 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  1b 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  1b 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  1b 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  1b 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15839070
+>C:d001  1a 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  1a 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  1a 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  1a 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  1a 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15858725
+>C:d001  19 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  19 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  19 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  19 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  19 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15878383
+>C:d001  18 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  18 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  18 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  18 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  18 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15898038
+>C:d001  17 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  17 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  17 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  17 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  17 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15917693
+>C:d001  16 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  16 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  16 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  16 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  16 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15937351
+>C:d001  15 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  15 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  15 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  15 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  15 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15957006
+>C:d001  14 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  14 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  14 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  14 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  14 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15976661
+>C:d001  13 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  13 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  13 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  13 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  13 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15996319
+>C:d001  12 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  12 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  12 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  12 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  12 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16015974
+>C:d001  11 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  11 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  11 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  11 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  11 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16035629
+>C:d001  10 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  10 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  10 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  10 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  10 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16055287
+>C:d001  0f 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  0f 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  0f 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  0f 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  0f 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16074942
+>C:d001  0e 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  0e 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  0e 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  0e 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  0e 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16094597
+>C:d001  0d 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  0d 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  0d 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  0d 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  0d 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16114255
+>C:d001  0c 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  0c 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  0c 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  0c 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  0c 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16133910
+>C:d001  0b 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  0b 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  0b 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  0b 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  0b 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16153565
+>C:d001  0a 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  0a 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  0a 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  0a 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  0a 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  254/$0fe,  15/$0f
+.C:115a  C6 FD       DEC $FD        - A:00 X:00 Y:28 SP:ee ..-..IZC   16173249
+>C:d001  09 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   	
+>C:d011  1b fe 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   ю»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  09 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   	
+>C:d051  1b fe 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   ю»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  09 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   	
+>C:d091  1b fe 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   ю»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  09 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   	
+>C:d0d1  1b fe 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   ю»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  09 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   	
+>C:d111  1b fe 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   ю»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16192877
+>C:d001  08 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  08 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  08 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  08 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  08 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16212535
+>C:d001  07 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  07 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  07 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  07 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  07 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16232190
+>C:d001  06 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  06 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  06 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  06 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  06 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16251845
+>C:d001  05 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  05 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  05 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  05 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  05 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16271503
+>C:d001  04 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  04 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  04 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  04 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  04 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16291158
+>C:d001  03 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  03 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  03 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  03 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  03 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16310813
+>C:d001  02 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  02 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  02 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  02 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  02 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16330471
+>C:d001  01 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  01 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  01 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  01 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  01 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16350126
+>C:d001  00 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  00 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  00 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  00 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  00 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16369783
+>C:d001  ff 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   €
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  ff 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   €
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  ff 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   €
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  ff 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   €
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  ff 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   €
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16389437
+>C:d001  fe 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ю
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  fe 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ю
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  fe 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ю
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  fe 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ю
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  fe 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ю
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16409094
+>C:d001  fd 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   э
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  fd 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   э
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  fd 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   э
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  fd 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   э
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  fd 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   э
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  60/$3c
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16428759
+>C:d001  fc 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ь
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  fc 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ь
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  fc 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ь
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  fc 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ь
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  fc 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ь
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  60/$3c
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16448415
+>C:d001  fb 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ы
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  fb 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ы
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  fb 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ы
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  fb 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ы
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  fb 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ы
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  60/$3c
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16468071
+>C:d001  fa 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ъ
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  fa 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ъ
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  fa 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ъ
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  fa 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ъ
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  fa 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ъ
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  60/$3c
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16487727
+>C:d001  f9 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   щ
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  f9 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   щ
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  f9 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   щ
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  f9 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   щ
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  f9 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   щ
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  60/$3c
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16507383
+>C:d001  f8 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ш
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  f8 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ш
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  f8 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ш
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  f8 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ш
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  f8 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ш
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  60/$3c
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16527039
+>C:d001  f7 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ч
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  f7 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ч
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  f7 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ч
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  f7 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ч
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  f7 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ч
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  60/$3c
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16546695
+>C:d001  f6 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ц
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  f6 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ц
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  f6 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ц
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  f6 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ц
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  f6 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ц
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  60/$3c
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16566351
+>C:d001  f5 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   х
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  f5 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   х
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  f5 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   х
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  f5 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   х
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  f5 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   х
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  60/$3c
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16586007
+>C:d001  f4 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ф
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  f4 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ф
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  f4 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ф
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  f4 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ф
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  f4 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ф
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  60/$3c
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16605663
+>C:d001  f3 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   у
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  f3 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   у
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  f3 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   у
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  f3 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   у
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  f3 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   у
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  60/$3c
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16625319
+>C:d001  f2 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   т
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  f2 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   т
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  f2 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   т
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  f2 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   т
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  f2 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   т
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  254/$0fe,  22/$16
+.C:115a  C6 FD       DEC $FD        - A:AA X:01 Y:28 SP:ee N.-..I..   16645000
+>C:d001  f1 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   с
+>C:d011  1b fe 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   ю»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  f1 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   с
+>C:d051  1b fe 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   ю»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  f1 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   с
+>C:d091  1b fe 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   ю»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  f1 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   с
+>C:d0d1  1b fe 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   ю»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  f1 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   с
+>C:d111  1b fe 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   ю»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  60/$3c
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16664631
+>C:d001  f0 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   р
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  f0 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   р
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  f0 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   р
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  f0 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   р
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  f0 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   р
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  60/$3c
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16684287
+>C:d001  ef 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   п
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  ef 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   п
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  ef 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   п
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  ef 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   п
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  ef 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   п
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  60/$3c
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16703943
+>C:d001  ee 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   о
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  ee 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   о
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  ee 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   о
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  ee 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   о
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  ee 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   о
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  60/$3c
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16723599
+>C:d001  ed 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   н
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  ed 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   н
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  ed 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   н
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  ed 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   н
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  ed 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   н
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  60/$3c
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16743255
+>C:d001  ec 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   м
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  ec 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   м
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  ec 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   м
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  ec 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   м
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  ec 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   м
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  60/$3c
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16762911
+>C:d001  eb 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   л
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  eb 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   л
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  eb 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   л
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  eb 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   л
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  eb 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   л
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  60/$3c
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16782567
+>C:d001  ea 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   к
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  ea 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   к
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  ea 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   к
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  ea 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   к
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  ea 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   к
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  60/$3c
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16802223
+>C:d001  e9 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   й
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  e9 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   й
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  e9 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   й
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  e9 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   й
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  e9 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   й
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  55/$37
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16821874
+>C:d001  e8 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   и
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  e8 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   и
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  e8 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   и
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  e8 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   и
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  e8 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   и
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16841525
+>C:d001  e7 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   з
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  e7 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   з
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  e7 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   з
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  e7 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   з
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  e7 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   з
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16861182
+>C:d001  e6 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ж
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  e6 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ж
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  e6 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ж
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  e6 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ж
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  e6 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ж
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16880839
+>C:d001  e5 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   е
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  e5 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   е
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  e5 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   е
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  e5 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   е
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  e5 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   е
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16900493
+>C:d001  e4 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   д
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  e4 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   д
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  e4 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   д
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  e4 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   д
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  e4 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   д
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16920150
+>C:d001  e3 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   г
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  e3 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   г
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  e3 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   г
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  e3 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   г
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  e3 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   г
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16939807
+>C:d001  e2 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   в
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  e2 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   в
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  e2 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   в
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  e2 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   в
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  e2 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   в
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16959461
+>C:d001  e1 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   б
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  e1 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   б
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  e1 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   б
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  e1 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   б
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  e1 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   б
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16979118
+>C:d001  e0 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   а
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  e0 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   а
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  e0 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   а
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  e0 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   а
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  e0 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   а
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16998775
+>C:d001  df 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   я
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  df 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   я
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  df 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   я
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  df 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   я
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  df 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   я
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   17018429
+>C:d001  de 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ё
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  de 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ё
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  de 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ё
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  de 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ё
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  de 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ё
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   17038086
+>C:d001  dd 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   Ё
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  dd 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   Ё
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  dd 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   Ё
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  dd 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   Ё
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  dd 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   Ё
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   17057743
+>C:d001  dc 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   №
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  dc 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   №
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  dc 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   №
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  dc 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   №
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  dc 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   №
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   17077397
+>C:d001  db 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   џ
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  db 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   џ
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  db 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   џ
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  db 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   џ
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  db 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   џ
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   17097054
+>C:d001  da 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   Џ
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  da 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   Џ
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  da 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   Џ
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  da 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   Џ
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  da 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   Џ
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  254/$0fe,  14/$0e
+.C:115a  C6 FD       DEC $FD        - A:55 X:02 Y:28 SP:ee N.-..I..   17116736
+>C:d001  d9 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ў
+>C:d011  1b fe 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   ю»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  d9 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ў
+>C:d051  1b fe 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   ю»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  d9 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ў
+>C:d091  1b fe 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   ю»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  d9 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ў
+>C:d0d1  1b fe 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   ю»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  d9 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   ў
+>C:d111  1b fe 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   ю»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   17136366
+>C:d001  d8 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   Ў
+>C:d011  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d021  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d031  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d041  d8 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   Ў
+>C:d051  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d061  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d071  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d081  d8 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   Ў
+>C:d091  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0a1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0b1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d0c1  d8 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   Ў
+>C:d0d1  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d0e1  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€
+>C:d0f1  ff ff ff ff  ff ff ff ff  ff ff ff ff  ff ff ff a0   €€€€€€€€€€€€€€€†
+>C:d101  d8 00 00 00  00 00 00 00  00 00 00 00  00 00 00 00   Ў
+>C:d111  1b fd 00 00  01 c8 00 15  72 f1 00 00  00 00 01 fb   э»rсы
+>C:d121  fe f1 f2 f3  f4 f0 f7 f2  f3 f4 f5 f6  f7 fc ff ff   юстуфрчтуфхцчь€€

@@ -1,0 +1,309 @@
+break 1179
+g $1000
+clear 1
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+m $d012 $d012
+m $fd $fd
+m $d015 $d015
+g
+quit

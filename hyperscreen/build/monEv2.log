@@ -1,0 +1,114 @@
+BREAK: 1  C:$10bc  (Stop on exec)
+#1 (Stop on  exec 10bc)   50/$032,  39/$27
+.C:10bc  A9 01       LDA #$01       - A:00 X:F0 Y:28 SP:f0 ..-..IZC   12406125
+ERROR -- Wrong syntax:
+  clear 1
+        ^
+Stepping through the next 8 instruction(s).
+.C:10cc  85 FF       STA $FF        - A:01 X:F0 Y:28 SP:f0 ..-..I.C   12406147
+>C:00ff  21                                                   !
+>C:00fd  c8                                                   È
+#1 (Stop on  exec 10bc)   52/$034,  20/$14
+.C:10bc  A9 01       LDA #$01       - A:00 X:F0 Y:28 SP:f0 ..-..IZC   12425888
+Stepping through the next 8 instruction(s).
+.C:10d0  C9 01       CMP #$01       - A:02 X:F0 Y:28 SP:f0 ..-..I..   12425912
+>C:00ff  02                                                   
+>C:00fd  c8                                                   È
+#1 (Stop on  exec 10bc)   80/$050,  38/$26
+.C:10bc  A9 01       LDA #$01       - A:00 X:F0 Y:28 SP:f0 ..-..IZC   12427670
+Stepping through the next 8 instruction(s).
+.C:10d0  C9 01       CMP #$01       - A:03 X:F0 Y:28 SP:f0 ..-..I..   12427694
+>C:00ff  03                                                   
+>C:00fd  c8                                                   È
+#1 (Stop on  exec 10bc)  249/$0f9,  39/$27
+.C:10bc  A9 01       LDA #$01       - A:00 X:F0 Y:28 SP:f0 ..-..IZC   12438318
+Stepping through the next 8 instruction(s).
+.C:10d0  C9 01       CMP #$01       - A:04 X:F0 Y:28 SP:f0 ..-..I..   12438342
+>C:00ff  04                                                   
+>C:00fd  c8                                                   È
+#1 (Stop on  exec 10bc)  251/$0fb,  40/$28
+.C:10bc  A9 01       LDA #$01       - A:00 X:F0 Y:28 SP:f0 ..-..IZC   12438445
+Stepping through the next 8 instruction(s).
+.C:10d0  C9 01       CMP #$01       - A:05 X:F0 Y:28 SP:f0 ..-..I..   12438469
+>C:00ff  05                                                   
+>C:00fd  c8                                                   È
+#1 (Stop on  exec 10bc)   50/$032,  39/$27
+.C:10bc  A9 01       LDA #$01       - A:00 X:F0 Y:28 SP:f0 ..-..IZC   12445437
+Stepping through the next 8 instruction(s).
+.C:10d0  C9 01       CMP #$01       - A:06 X:F0 Y:28 SP:f0 ..-..I..   12445461
+>C:00ff  06                                                   
+>C:00fd  c8                                                   È
+#1 (Stop on  exec 10bc)   50/$032,  40/$28
+.C:10bc  A9 01       LDA #$01       - A:00 X:F0 Y:28 SP:f0 ..-..IZC   12465094
+Stepping through the next 8 instruction(s).
+.C:10cc  85 FF       STA $FF        - A:01 X:F0 Y:28 SP:f0 ..-..I.C   12465116
+>C:00ff  07                                                   
+>C:00fd  c7                                                   Ç
+#1 (Stop on  exec 10bc)   52/$034,  17/$11
+.C:10bc  A9 01       LDA #$01       - A:00 X:F0 Y:28 SP:f0 ..-..IZC   12484853
+Stepping through the next 8 instruction(s).
+.C:10d0  C9 01       CMP #$01       - A:02 X:F0 Y:28 SP:f0 ..-..I..   12484877
+>C:00ff  02                                                   
+>C:00fd  c7                                                   Ç
+#1 (Stop on  exec 10bc)   80/$050,  38/$26
+.C:10bc  A9 01       LDA #$01       - A:00 X:F0 Y:28 SP:f0 ..-..IZC   12486638
+Stepping through the next 8 instruction(s).
+.C:10d0  C9 01       CMP #$01       - A:03 X:F0 Y:28 SP:f0 ..-..I..   12486662
+>C:00ff  03                                                   
+>C:00fd  c7                                                   Ç
+#1 (Stop on  exec 10bc)  249/$0f9,  39/$27
+.C:10bc  A9 01       LDA #$01       - A:00 X:F0 Y:28 SP:f0 ..-..IZC   12497286
+Stepping through the next 8 instruction(s).
+.C:10d0  C9 01       CMP #$01       - A:04 X:F0 Y:28 SP:f0 ..-..I..   12497310
+>C:00ff  04                                                   
+>C:00fd  c7                                                   Ç
+#1 (Stop on  exec 10bc)  251/$0fb,  40/$28
+.C:10bc  A9 01       LDA #$01       - A:00 X:F0 Y:28 SP:f0 ..-..IZC   12497413
+Stepping through the next 8 instruction(s).
+.C:10d0  C9 01       CMP #$01       - A:05 X:F0 Y:28 SP:f0 ..-..I..   12497437
+>C:00ff  05                                                   
+>C:00fd  c7                                                   Ç
+#1 (Stop on  exec 10bc)   50/$032,  39/$27
+.C:10bc  A9 01       LDA #$01       - A:00 X:F0 Y:28 SP:f0 ..-..IZC   12504405
+Stepping through the next 8 instruction(s).
+.C:10d0  C9 01       CMP #$01       - A:06 X:F0 Y:28 SP:f0 ..-..I..   12504429
+>C:00ff  06                                                   
+>C:00fd  c7                                                   Ç
+#1 (Stop on  exec 10bc)   50/$032,  40/$28
+.C:10bc  A9 01       LDA #$01       - A:00 X:F0 Y:28 SP:f0 ..-..IZC   12524062
+Stepping through the next 8 instruction(s).
+.C:10cc  85 FF       STA $FF        - A:01 X:F0 Y:28 SP:f0 ..-..I.C   12524084
+>C:00ff  07                                                   
+>C:00fd  c6                                                   Æ
+#1 (Stop on  exec 10bc)   52/$034,  17/$11
+.C:10bc  A9 01       LDA #$01       - A:00 X:F0 Y:28 SP:f0 ..-..IZC   12543821
+Stepping through the next 8 instruction(s).
+.C:10d0  C9 01       CMP #$01       - A:02 X:F0 Y:28 SP:f0 ..-..I..   12543845
+>C:00ff  02                                                   
+>C:00fd  c6                                                   Æ
+#1 (Stop on  exec 10bc)   80/$050,  38/$26
+.C:10bc  A9 01       LDA #$01       - A:00 X:F0 Y:28 SP:f0 ..-..IZC   12545606
+Stepping through the next 8 instruction(s).
+.C:10d0  C9 01       CMP #$01       - A:03 X:F0 Y:28 SP:f0 ..-..I..   12545630
+>C:00ff  03                                                   
+>C:00fd  c6                                                   Æ
+#1 (Stop on  exec 10bc)  249/$0f9,  39/$27
+.C:10bc  A9 01       LDA #$01       - A:00 X:F0 Y:28 SP:f0 ..-..IZC   12556254
+Stepping through the next 8 instruction(s).
+.C:10d0  C9 01       CMP #$01       - A:04 X:F0 Y:28 SP:f0 ..-..I..   12556278
+>C:00ff  04                                                   
+>C:00fd  c6                                                   Æ
+#1 (Stop on  exec 10bc)  251/$0fb,  40/$28
+.C:10bc  A9 01       LDA #$01       - A:00 X:F0 Y:28 SP:f0 ..-..IZC   12556381
+Stepping through the next 8 instruction(s).
+.C:10d0  C9 01       CMP #$01       - A:05 X:F0 Y:28 SP:f0 ..-..I..   12556405
+>C:00ff  05                                                   
+>C:00fd  c6                                                   Æ
+#1 (Stop on  exec 10bc)   50/$032,  39/$27
+.C:10bc  A9 01       LDA #$01       - A:00 X:F0 Y:28 SP:f0 ..-..IZC   12563373
+Stepping through the next 8 instruction(s).
+.C:10d0  C9 01       CMP #$01       - A:06 X:F0 Y:28 SP:f0 ..-..I..   12563397
+>C:00ff  06                                                   
+>C:00fd  c6                                                   Æ
+#1 (Stop on  exec 10bc)   50/$032,  40/$28
+.C:10bc  A9 01       LDA #$01       - A:00 X:F0 Y:28 SP:f0 ..-..IZC   12583030

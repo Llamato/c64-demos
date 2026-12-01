@@ -1,0 +1,76 @@
+break 10bc
+g $1000
+clear 1
+step 8
+m $ff $ff
+m $fd $fd
+g
+step 8
+m $ff $ff
+m $fd $fd
+g
+step 8
+m $ff $ff
+m $fd $fd
+g
+step 8
+m $ff $ff
+m $fd $fd
+g
+step 8
+m $ff $ff
+m $fd $fd
+g
+step 8
+m $ff $ff
+m $fd $fd
+g
+step 8
+m $ff $ff
+m $fd $fd
+g
+step 8
+m $ff $ff
+m $fd $fd
+g
+step 8
+m $ff $ff
+m $fd $fd
+g
+step 8
+m $ff $ff
+m $fd $fd
+g
+step 8
+m $ff $ff
+m $fd $fd
+g
+step 8
+m $ff $ff
+m $fd $fd
+g
+step 8
+m $ff $ff
+m $fd $fd
+g
+step 8
+m $ff $ff
+m $fd $fd
+g
+step 8
+m $ff $ff
+m $fd $fd
+g
+step 8
+m $ff $ff
+m $fd $fd
+g
+step 8
+m $ff $ff
+m $fd $fd
+g
+step 8
+m $ff $ff
+m $fd $fd
+g
+quit

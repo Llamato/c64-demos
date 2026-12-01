@@ -1,0 +1,246 @@
+BREAK: 1  C:$115a  (Stop on exec)
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12261677
+ERROR -- Wrong syntax:
+  clear 1
+        ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12281334
+>C:d001  c7                                                   Ç
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12300991
+>C:d001  c6                                                   Æ
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12320645
+>C:d001  c5                                                   Å
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12340302
+>C:d001  c4                         Ä
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12359959
+>C:d001  c3                         Ã
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12379613
+>C:d001  c2                         Â
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12399270
+>C:d001  c1                         Á
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12418927
+>C:d001  c0                         À
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12438581
+>C:d001  bf                         ¿
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12458238
+>C:d001  be                         ¾
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12477895
+>C:d001  bd                         ½
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12497549
+>C:d001  bc                         ¼
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12517206
+>C:d001  bb                         »
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12536863
+>C:d001  ba                         º
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12556517
+>C:d001  b9                         ¹
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12576174
+>C:d001  b8                         ¸
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12595831
+>C:d001  b7                         ·
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12615485
+>C:d001  b6                         ¶
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12635142
+>C:d001  b5                         µ
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12654799
+>C:d001  b4                         ´
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12674453
+>C:d001  b3                         ³
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12694110
+>C:d001  b2                         ²
+#1 (Stop on  exec 115a)  254/$0fe,  14/$0e
+.C:115a  C6 FD       DEC $FD        - A:AA X:01 Y:28 SP:ee N.-..I..   12713792
+>C:d001  b1                         ±
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12733422
+>C:d001  b0                         °
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12753079
+>C:d001  af                         ¯
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12772733
+>C:d001  ae                         ®
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12792390
+>C:d001  ad                         ­
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12812047
+>C:d001  ac                         ¬
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12831701
+>C:d001  ab                         «
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12851358
+>C:d001  aa                         ª
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12871015
+>C:d001  a9                         ©
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12890669
+>C:d001  a8                         ¨
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12910326
+>C:d001  a7                         §
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12929983
+>C:d001  a6                         ¦
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12949637
+>C:d001  a5                         ¥
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12969294
+>C:d001  a4                         ¤
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12988951
+>C:d001  a3                         £
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13008605
+>C:d001  a2                         ¢
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13028262
+>C:d001  a1                         ¡
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13047919
+>C:d001  a0                          
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13067573
+>C:d001  9f                         Ÿ
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13087230
+>C:d001  9e                         ž
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13106887
+>C:d001  9d                         
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13126541
+>C:d001  9c                         œ
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13146198
+>C:d001  9b                         ›
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13165855
+>C:d001  9a                         š
+#1 (Stop on  exec 115a)  254/$0fe,  12/$0c
+.C:115a  C6 FD       DEC $FD        - A:55 X:02 Y:28 SP:ee N.-..I..   13185534
+>C:d001  99                         ™
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13205167
+>C:d001  98                         ˜
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13224821
+>C:d001  97                         —
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13244478
+>C:d001  96                         –
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13264135
+>C:d001  95                         •
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13283789
+>C:d001  94                         ”
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13303446
+>C:d001  93                         “
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13323103
+>C:d001  92                         ’
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13342757
+>C:d001  91                         ‘
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13362414
+>C:d001  90                         
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13382071
+>C:d001  8f                         
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13401725
+>C:d001  8e                         Ž
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13421382
+>C:d001  8d                         
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13441039
+>C:d001  8c                         Œ
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13460693
+>C:d001  8b                         ‹
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13480350
+>C:d001  8a                         Š
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13500007
+>C:d001  89                         ‰
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13519661
+>C:d001  88                         ˆ
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13539318
+>C:d001  87                         ‡
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13558975
+>C:d001  86                         †
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13578629
+>C:d001  85                         …
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13598286
+>C:d001  84                         „
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13617943
+>C:d001  83                         ƒ
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13637597
+>C:d001  82                         ‚
+#1 (Stop on  exec 115a)  254/$0fe,  13/$0d
+.C:115a  C6 FD       DEC $FD        - A:F0 X:03 Y:28 SP:ee N.-..I..   13657279
+>C:d001  81                         
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13676909
+>C:d001  80                         €
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13696566
+>C:d001  7f                         
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13716223
+>C:d001  7e                         ~
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13735877
+>C:d001  7d                         }
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13755534
+>C:d001  7c                         |
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13775191
+>C:d001  7b                         {
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13794845
+>C:d001  7a                         z
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13814502
+>C:d001  79                         y
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13834159
+>C:d001  78                         x

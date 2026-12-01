@@ -1,0 +1,28 @@
+UNTIL: 1  C:$1111  (Stop on exec)
+#1 (Stop on  exec 1111)   51/$033,  10/$0a
+.C:1111  20 FD 10    JSR $10FD      - A:01 X:F0 Y:28 SP:f0 ..-..IZC   12366847
+>C:00fd  c8                                                   È
+>C:d015  01                                                   
+>C:d012  33                                                   3
+ERROR -- Wrong syntax:
+  clear 1
+        ^
+BREAK: 1  C:$111c  (Stop on exec)
+UNTIL: 2  C:$111c  (Stop on exec)
+#1 (Stop on  exec 111c)   52/$034,  54/$36
+.C:111c  20 F3 10    JSR $10F3      - A:02 X:F0 Y:28 SP:f0 ..-..IZC   12386610
+#2 (Stop on  exec 111c)   52/$034,  54/$36
+.C:111c  20 F3 10    JSR $10F3      - A:02 X:F0 Y:28 SP:f0 ..-..IZC   12386610
+>C:00fd  c8                                                   È
+>C:d015  01                                                   
+ERROR -- Wrong syntax:
+  clear 1
+        ^
+BREAK: 3  C:$1127  (Stop on exec)
+UNTIL: 4  C:$1127  (Stop on exec)
+#3 (Stop on  exec 1127)   81/$051,  13/$0d
+.C:1127  20 07 11    JSR $1107      - A:03 X:F0 Y:28 SP:f0 ..-..IZC   12388396
+#4 (Stop on  exec 1127)   81/$051,  13/$0d
+.C:1127  20 07 11    JSR $1107      - A:03 X:F0 Y:28 SP:f0 ..-..IZC   12388396
+>C:00fd  c8                                                   È
+>C:d015  01                                                   

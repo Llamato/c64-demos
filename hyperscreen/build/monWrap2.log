@@ -1,0 +1,706 @@
+BREAK: 1  C:$115a  (Stop on exec)
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12418927
+ERROR -- Wrong syntax:
+  clear 1
+        ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12438581
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12458238
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12477895
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12497549
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12517206
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12536863
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12556517
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12576174
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12595831
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12615485
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12635142
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12654799
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12674453
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12694110
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12713767
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12733421
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12753078
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12772735
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12792389
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12812046
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12831703
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12851357
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  254/$0fe,  13/$0d
+.C:115a  C6 FD       DEC $FD        - A:AA X:01 Y:28 SP:ee N.-..I..   12871039
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12890669
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12910326
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12929983
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12949637
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12969294
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12988951
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13008605
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13028262
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13047919
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13067573
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13087230
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13106887
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13126541
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13146198
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13165855
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13185509
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13205166
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13224823
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13244477
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13264134
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13283791
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13303445
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13323102
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  254/$0fe,  14/$0e
+.C:115a  C6 FD       DEC $FD        - A:55 X:02 Y:28 SP:ee N.-..I..   13342784
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13362414
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13382071
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13401725
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13421382
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13441039
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13460693
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13480350
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13500007
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13519661
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13539318
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13558975
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13578629
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13598286
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13617943
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13637597
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13657254
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13676911
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13696565
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13716222
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13735879
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13755533
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13775190
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13794847
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  254/$0fe,  12/$0c
+.C:115a  C6 FD       DEC $FD        - A:F0 X:03 Y:28 SP:ee N.-..I..   13814526
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13834159
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13853813
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13873470
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13893127
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13912781
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13932438
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13952095
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13971749
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13991406
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14011063
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14030717
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14050374
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14070031
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14089685
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14109342
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14128999
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14148653
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14168310
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14187967
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14207621
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14227278
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14246935
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14266589
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  254/$0fe,  13/$0d
+.C:115a  C6 FD       DEC $FD        - A:0F X:04 Y:28 SP:ee N.-..I..   14286271
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14305901
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14325558
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14345215
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14364869
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14384526
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14404183
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14423837
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14443494
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14463151
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14482805
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14502462
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14522119
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14541773
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14561430
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14581087
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14600741
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14620398
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14640055
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14659709
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14679366
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14699023
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14718677
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14738334
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  254/$0fe,  14/$0e
+.C:115a  C6 FD       DEC $FD        - A:CC X:05 Y:28 SP:ee N.-..I..   14758016
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14777646
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14797303
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14816957
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14836614
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14856271
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14875925
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14895582
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14915239
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14934893
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14954550
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14974207
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14993861
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15013518
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15033175
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15052829
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15072486
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15092143
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15111797
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  51/$33
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15131454
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  52/$34
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15151111
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^
+#1 (Stop on  exec 115a)  253/$0fd,  50/$32
+.C:115a  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15170765
+ERROR -- Unexpected token:
+  m $d001 $d001 $d015
+                ^

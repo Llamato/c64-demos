@@ -1,0 +1,15 @@
+until 1111
+m $fd $fd
+m $d015 $d015
+m $d012 $d012
+clear 1
+break 111c
+until 111c
+m $fd $fd
+m $d015 $d015
+clear 1
+break 1127
+until 1127
+m $fd $fd
+m $d015 $d015
+quit

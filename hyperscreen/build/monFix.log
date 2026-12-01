@@ -1,0 +1,462 @@
+BREAK: 1  C:$112c  (Stop on exec)
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12222362
+ERROR -- Wrong syntax:
+  clear 1
+        ^
+>C:3fff  aa                                                   ª
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12242019
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12261673
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12281330
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12300987
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12320641
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12340298
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12359955
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12379609
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12399266
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12418923
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12438577
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12458234
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12477891
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12497545
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12517202
+>C:3fff  aa                                                   ª
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12536859
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12556513
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12576170
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12595827
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12615481
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12635138
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12654795
+#1 (Stop on  exec 112c)  254/$0fe,   8/$08
+.C:112c  C6 FD       DEC $FD        - A:AA X:01 Y:28 SP:ee N.-..I..   12674474
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12694107
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12713761
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12733418
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12753075
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12772729
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12792386
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12812043
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12831697
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12851354
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12871011
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12890665
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12910322
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12929979
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12949633
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12969290
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   12988947
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13008601
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13028258
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13047915
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13067569
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13087226
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13106883
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13126537
+#1 (Stop on  exec 112c)  254/$0fe,   9/$09
+.C:112c  C6 FD       DEC $FD        - A:55 X:02 Y:28 SP:ee N.-..I..   13146219
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13165849
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13185506
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13205163
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13224817
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13244474
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13264131
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13283785
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13303442
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13323099
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13342753
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13362410
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13382067
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13401721
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13421378
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13441035
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13460689
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13480346
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13500003
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13519657
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13539314
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13558971
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13578625
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13598282
+#1 (Stop on  exec 112c)  254/$0fe,  10/$0a
+.C:112c  C6 FD       DEC $FD        - A:F0 X:03 Y:28 SP:ee N.-..I..   13617964
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13637594
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13657251
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13676905
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13696562
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13716219
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13735873
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13755530
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13775187
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13794841
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13814498
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13834155
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13853809
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13873466
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13893123
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13912777
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13932434
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13952091
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13971745
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   13991402
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14011059
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14030713
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14050370
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14070027
+#1 (Stop on  exec 112c)  254/$0fe,   8/$08
+.C:112c  C6 FD       DEC $FD        - A:0F X:04 Y:28 SP:ee N.-..I..   14089706
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14109339
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14128993
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14148650
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14168307
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14187961
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14207618
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14227275
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14246929
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14266586
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14286243
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14305897
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14325554
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14345211
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14364865
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14384522
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14404179
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14423833
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14443490
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14463147
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14482801
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14502458
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14522115
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14541769
+#1 (Stop on  exec 112c)  254/$0fe,   9/$09
+.C:112c  C6 FD       DEC $FD        - A:CC X:05 Y:28 SP:ee N.-..I..   14561451
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14581081
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14600738
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14620395
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14640049
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14659706
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14679363
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14699017
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14718674
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14738331
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14757985
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14777642
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14797299
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14816953
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14836610
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14856267
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14875921
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14895578
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14915235
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14934889
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14954546
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14974203
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   14993857
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15013514
+#1 (Stop on  exec 112c)  254/$0fe,  10/$0a
+.C:112c  C6 FD       DEC $FD        - A:33 X:06 Y:28 SP:ee N.-..I..   15033196
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15052826
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15072483
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15092137
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15111794
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15131451
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15151105
+>C:d001  33                         3
+>C:d015  01                         
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15170762
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15190419
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15210073
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15229730
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15249387
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15269041
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15288698
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15308355
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15328009
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15347666
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15367323
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15386977
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15406634
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15426291
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15445945
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15465602
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15485259
+#1 (Stop on  exec 112c)  254/$0fe,   8/$08
+.C:112c  C6 FD       DEC $FD        - A:FF X:07 Y:28 SP:ee N.-..I..   15504938
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15524571
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15544225
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15563882
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15583539
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15603193
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15622850
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15642507
+>C:d001  1a                         
+>C:d015  01                         
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15662161
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15681818
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15701475
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15721129
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15740786
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15760443
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15780097
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15799754
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15819411
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15839065
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15858722
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15878379
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15898033
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15917690
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15937345
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15957003
+#1 (Stop on  exec 112c)  254/$0fe,  10/$0a
+.C:112c  C6 FD       DEC $FD        - A:00 X:00 Y:28 SP:ee ..-..IZC   15976684
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   15996315
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16015970
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16035625
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16055283
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16074938
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16094593
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16114251
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16133906
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16153561
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16173218
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16192875
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16212529
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16232186
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16251843
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16271497
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16291154
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16310811
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16330465
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16350122
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16369779
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16389433
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16409090
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16428747
+#1 (Stop on  exec 112c)  254/$0fe,   8/$08
+.C:112c  C6 FD       DEC $FD        - A:AA X:01 Y:28 SP:ee N.-..I..   16448426
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16468059
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16487713
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16507370
+#1 (Stop on  exec 112c)  253/$0fd,  48/$30
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16527027
+#1 (Stop on  exec 112c)  253/$0fd,  46/$2e
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16546681
+#1 (Stop on  exec 112c)  253/$0fd,  47/$2f
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16566338
+#1 (Stop on  exec 112c)  253/$0fd,  53/$35
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16586000
+#1 (Stop on  exec 112c)  253/$0fd,  53/$35
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16605656
+#1 (Stop on  exec 112c)  253/$0fd,  53/$35
+.C:112c  C6 FD       DEC $FD        - A:1B X:F0 Y:28 SP:ee ..-..I.C   16625312
+>C:d001  e8                         è
+>C:d015  01                         

@@ -1,0 +1,438 @@
+BREAK: 1  C:$1179  (Stop on exec)
+#1 (Stop on  exec 1179)   52/$034,  48/$30
+.C:1179  C6 FD       DEC $FD        - A:C8 X:F0 Y:28 SP:ee ..-..I.C   12484884
+ERROR -- Wrong syntax:
+  clear 1
+        ^
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:C7 X:F0 Y:28 SP:ee ..-..I.C   12543853
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:C6 X:F0 Y:28 SP:ee ..-..I.C   12602821
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:C5 X:F0 Y:28 SP:ee ..-..I.C   12661789
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:C4 X:F0 Y:28 SP:ee ..-..I.C   12720757
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:C3 X:F0 Y:28 SP:ee ..-..I.C   12779725
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:C2 X:F0 Y:28 SP:ee ..-..I.C   12838693
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:C1 X:F0 Y:28 SP:ee ..-..I.C   12897661
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:C0 X:F0 Y:28 SP:ee ..-..I.C   12956629
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:BF X:F0 Y:28 SP:ee ..-..I.C   13015597
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:BE X:F0 Y:28 SP:ee ..-..I.C   13074565
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:BD X:F0 Y:28 SP:ee ..-..I.C   13133533
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:BC X:F0 Y:28 SP:ee ..-..I.C   13192501
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:BB X:F0 Y:28 SP:ee ..-..I.C   13251469
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:BA X:F0 Y:28 SP:ee ..-..I.C   13310437
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:B9 X:F0 Y:28 SP:ee ..-..I.C   13369405
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:B8 X:F0 Y:28 SP:ee ..-..I.C   13428373
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:B7 X:F0 Y:28 SP:ee ..-..I.C   13487341
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:B6 X:F0 Y:28 SP:ee ..-..I.C   13546309
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:B5 X:F0 Y:28 SP:ee ..-..I.C   13605277
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:B4 X:F0 Y:28 SP:ee ..-..I.C   13664245
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:B3 X:F0 Y:28 SP:ee ..-..I.C   13723213
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:B2 X:F0 Y:28 SP:ee ..-..I.C   13782181
+#1 (Stop on  exec 1179)   53/$035,  11/$0b
+.C:1179  C6 FD       DEC $FD        - A:AA X:01 Y:28 SP:ee N.-..I..   13841174
+#1 (Stop on  exec 1179)   52/$034,  48/$30
+.C:1179  C6 FD       DEC $FD        - A:B0 X:F0 Y:28 SP:ee ..-..I.C   13900116
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:AF X:F0 Y:28 SP:ee ..-..I.C   13959085
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:AE X:F0 Y:28 SP:ee ..-..I.C   14018053
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:AD X:F0 Y:28 SP:ee ..-..I.C   14077021
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:AC X:F0 Y:28 SP:ee ..-..I.C   14135989
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:AB X:F0 Y:28 SP:ee ..-..I.C   14194957
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:AA X:F0 Y:28 SP:ee ..-..I.C   14253925
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:A9 X:F0 Y:28 SP:ee ..-..I.C   14312893
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:A8 X:F0 Y:28 SP:ee ..-..I.C   14371861
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:A7 X:F0 Y:28 SP:ee ..-..I.C   14430829
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:A6 X:F0 Y:28 SP:ee ..-..I.C   14489797
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:A5 X:F0 Y:28 SP:ee ..-..I.C   14548765
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:A4 X:F0 Y:28 SP:ee ..-..I.C   14607733
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:A3 X:F0 Y:28 SP:ee ..-..I.C   14666701
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:A2 X:F0 Y:28 SP:ee ..-..I.C   14725669
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:A1 X:F0 Y:28 SP:ee ..-..I.C   14784637
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:A0 X:F0 Y:28 SP:ee ..-..I.C   14843605
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:9F X:F0 Y:28 SP:ee ..-..I.C   14902573
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:9E X:F0 Y:28 SP:ee ..-..I.C   14961541
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:9D X:F0 Y:28 SP:ee ..-..I.C   15020509
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:9C X:F0 Y:28 SP:ee ..-..I.C   15079477
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:9B X:F0 Y:28 SP:ee ..-..I.C   15138445
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:9A X:F0 Y:28 SP:ee ..-..I.C   15197413
+#1 (Stop on  exec 1179)   53/$035,  11/$0b
+.C:1179  C6 FD       DEC $FD        - A:55 X:02 Y:28 SP:ee N.-..I..   15256406
+#1 (Stop on  exec 1179)   52/$034,  48/$30
+.C:1179  C6 FD       DEC $FD        - A:98 X:F0 Y:28 SP:ee ..-..I.C   15315348
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:97 X:F0 Y:28 SP:ee ..-..I.C   15374317
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:96 X:F0 Y:28 SP:ee ..-..I.C   15433285
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:95 X:F0 Y:28 SP:ee ..-..I.C   15492253
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:94 X:F0 Y:28 SP:ee ..-..I.C   15551221
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:93 X:F0 Y:28 SP:ee ..-..I.C   15610189
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:92 X:F0 Y:28 SP:ee ..-..I.C   15669157
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:91 X:F0 Y:28 SP:ee ..-..I.C   15728125
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:90 X:F0 Y:28 SP:ee ..-..I.C   15787093
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:8F X:F0 Y:28 SP:ee ..-..I.C   15846061
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:8E X:F0 Y:28 SP:ee ..-..I.C   15905029
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:8D X:F0 Y:28 SP:ee ..-..I.C   15963997
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:8C X:F0 Y:28 SP:ee ..-..I.C   16022965
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:8B X:F0 Y:28 SP:ee ..-..I.C   16081933
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:8A X:F0 Y:28 SP:ee ..-..I.C   16140901
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:89 X:F0 Y:28 SP:ee ..-..I.C   16199869
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:88 X:F0 Y:28 SP:ee ..-..I.C   16258837
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:87 X:F0 Y:28 SP:ee ..-..I.C   16317805
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:86 X:F0 Y:28 SP:ee ..-..I.C   16376773
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:85 X:F0 Y:28 SP:ee ..-..I.C   16435741
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:84 X:F0 Y:28 SP:ee ..-..I.C   16494709
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:83 X:F0 Y:28 SP:ee ..-..I.C   16553677
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:82 X:F0 Y:28 SP:ee ..-..I.C   16612645
+#1 (Stop on  exec 1179)   53/$035,  11/$0b
+.C:1179  C6 FD       DEC $FD        - A:F0 X:03 Y:28 SP:ee N.-..I..   16671638
+#1 (Stop on  exec 1179)   52/$034,  48/$30
+.C:1179  C6 FD       DEC $FD        - A:80 X:F0 Y:28 SP:ee ..-..I.C   16730580
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:7F X:F0 Y:28 SP:ee ..-..I.C   16789549
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:7E X:F0 Y:28 SP:ee ..-..I.C   16848517
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:7D X:F0 Y:28 SP:ee ..-..I.C   16907485
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:7C X:F0 Y:28 SP:ee ..-..I.C   16966453
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:7B X:F0 Y:28 SP:ee ..-..I.C   17025421
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:7A X:F0 Y:28 SP:ee ..-..I.C   17084389
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:79 X:F0 Y:28 SP:ee ..-..I.C   17143357
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:78 X:F0 Y:28 SP:ee ..-..I.C   17202325
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:77 X:F0 Y:28 SP:ee ..-..I.C   17261293
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:76 X:F0 Y:28 SP:ee ..-..I.C   17320261
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:75 X:F0 Y:28 SP:ee ..-..I.C   17379229
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:74 X:F0 Y:28 SP:ee ..-..I.C   17438197
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:73 X:F0 Y:28 SP:ee ..-..I.C   17497165
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:72 X:F0 Y:28 SP:ee ..-..I.C   17556133
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:71 X:F0 Y:28 SP:ee ..-..I.C   17615101
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:70 X:F0 Y:28 SP:ee ..-..I.C   17674069
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:6F X:F0 Y:28 SP:ee ..-..I.C   17733037
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:6E X:F0 Y:28 SP:ee ..-..I.C   17792005
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:6D X:F0 Y:28 SP:ee ..-..I.C   17850973
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:6C X:F0 Y:28 SP:ee ..-..I.C   17909941
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:6B X:F0 Y:28 SP:ee ..-..I.C   17968909
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:6A X:F0 Y:28 SP:ee ..-..I.C   18027877
+#1 (Stop on  exec 1179)   53/$035,  11/$0b
+.C:1179  C6 FD       DEC $FD        - A:0F X:04 Y:28 SP:ee N.-..I..   18086870
+#1 (Stop on  exec 1179)   52/$034,  48/$30
+.C:1179  C6 FD       DEC $FD        - A:68 X:F0 Y:28 SP:ee ..-..I.C   18145812
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:67 X:F0 Y:28 SP:ee ..-..I.C   18204781
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:66 X:F0 Y:28 SP:ee ..-..I.C   18263749
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:65 X:F0 Y:28 SP:ee ..-..I.C   18322717
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:64 X:F0 Y:28 SP:ee ..-..I.C   18381685
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:63 X:F0 Y:28 SP:ee ..-..I.C   18440653
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:62 X:F0 Y:28 SP:ee ..-..I.C   18499621
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:61 X:F0 Y:28 SP:ee ..-..I.C   18558589
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:60 X:F0 Y:28 SP:ee ..-..I.C   18617557
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:5F X:F0 Y:28 SP:ee ..-..I.C   18676525
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:5E X:F0 Y:28 SP:ee ..-..I.C   18735493
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:5D X:F0 Y:28 SP:ee ..-..I.C   18794461
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:5C X:F0 Y:28 SP:ee ..-..I.C   18853429
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:5B X:F0 Y:28 SP:ee ..-..I.C   18912397
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:5A X:F0 Y:28 SP:ee ..-..I.C   18971365
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:59 X:F0 Y:28 SP:ee ..-..I.C   19030333
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:58 X:F0 Y:28 SP:ee ..-..I.C   19089301
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:57 X:F0 Y:28 SP:ee ..-..I.C   19148269
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:56 X:F0 Y:28 SP:ee ..-..I.C   19207237
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:55 X:F0 Y:28 SP:ee ..-..I.C   19266205
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:54 X:F0 Y:28 SP:ee ..-..I.C   19325173
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:53 X:F0 Y:28 SP:ee ..-..I.C   19384141
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:52 X:F0 Y:28 SP:ee ..-..I.C   19443109
+#1 (Stop on  exec 1179)   53/$035,  11/$0b
+.C:1179  C6 FD       DEC $FD        - A:CC X:05 Y:28 SP:ee N.-..I..   19502102
+#1 (Stop on  exec 1179)   52/$034,  48/$30
+.C:1179  C6 FD       DEC $FD        - A:50 X:F0 Y:28 SP:ee ..-..I.C   19561044
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:4F X:F0 Y:28 SP:ee ..-..I.C   19620013
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:4E X:F0 Y:28 SP:ee ..-..I.C   19678981
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:4D X:F0 Y:28 SP:ee ..-..I.C   19737949
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:4C X:F0 Y:28 SP:ee ..-..I.C   19796917
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:4B X:F0 Y:28 SP:ee ..-..I.C   19855885
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:4A X:F0 Y:28 SP:ee ..-..I.C   19914853
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:49 X:F0 Y:28 SP:ee ..-..I.C   19973821
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:48 X:F0 Y:28 SP:ee ..-..I.C   20032789
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:47 X:F0 Y:28 SP:ee ..-..I.C   20091757
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:46 X:F0 Y:28 SP:ee ..-..I.C   20150725
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:45 X:F0 Y:28 SP:ee ..-..I.C   20209693
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:44 X:F0 Y:28 SP:ee ..-..I.C   20268661
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:43 X:F0 Y:28 SP:ee ..-..I.C   20327629
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:42 X:F0 Y:28 SP:ee ..-..I.C   20386597
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:41 X:F0 Y:28 SP:ee ..-..I.C   20445565
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:40 X:F0 Y:28 SP:ee ..-..I.C   20504533
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:3F X:F0 Y:28 SP:ee ..-..I.C   20563501
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:3E X:F0 Y:28 SP:ee ..-..I.C   20622469
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:3D X:F0 Y:28 SP:ee ..-..I.C   20681437
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:3C X:F0 Y:28 SP:ee ..-..I.C   20740405
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:3B X:F0 Y:28 SP:ee ..-..I.C   20799373
+>C:00fd  3b                         ;
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:3A X:F0 Y:28 SP:ee ..-..I.C   20858341
+#1 (Stop on  exec 1179)   53/$035,  11/$0b
+.C:1179  C6 FD       DEC $FD        - A:33 X:06 Y:28 SP:ee N.-..I..   20917334
+#1 (Stop on  exec 1179)   52/$034,  48/$30
+.C:1179  C6 FD       DEC $FD        - A:38 X:F0 Y:28 SP:ee ..-..I.C   20976276
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   21035254
+#1 (Stop on  exec 1179)   52/$034,  56/$38
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   21094220
+#1 (Stop on  exec 1179)   52/$034,  56/$38
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   21153188
+#1 (Stop on  exec 1179)   52/$034,  57/$39
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   21212157
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   21271126
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   21330094
+#1 (Stop on  exec 1179)   52/$034,  57/$39
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   21389061
+#1 (Stop on  exec 1179)   52/$034,  57/$39
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   21448029
+#1 (Stop on  exec 1179)   52/$034,  56/$38
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   21506996
+#1 (Stop on  exec 1179)   52/$034,  56/$38
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   21565964
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   21624934
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   21683902
+>C:00fd  2c                         ,
+#1 (Stop on  exec 1179)   52/$034,  57/$39
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   21742869
+#1 (Stop on  exec 1179)   52/$034,  57/$39
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   21801837
+#1 (Stop on  exec 1179)   52/$034,  56/$38
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   21860804
+#1 (Stop on  exec 1179)   52/$034,  56/$38
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   21919772
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   21978742
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   22037710
+#1 (Stop on  exec 1179)   52/$034,  57/$39
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   22096677
+#1 (Stop on  exec 1179)   52/$034,  57/$39
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   22155645
+#1 (Stop on  exec 1179)   52/$034,  56/$38
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   22214612
+#1 (Stop on  exec 1179)   52/$034,  56/$38
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   22273580
+#1 (Stop on  exec 1179)   53/$035,  20/$14
+.C:1179  C6 FD       DEC $FD        - A:FF X:07 Y:28 SP:ee N.-..I..   22332575
+#1 (Stop on  exec 1179)   52/$034,  56/$38
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   22391516
+#1 (Stop on  exec 1179)   52/$034,  56/$38
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   22450484
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   22509454
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   22568422
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   22627390
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   22686358
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   22745326
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   22804294
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   22863262
+>C:00fd  18                         
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   22922230
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   22981198
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   23040166
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   23099134
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   23158102
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   23217070
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   23276038
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   23335006
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   23393974
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   23452942
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   23511910
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   23570878
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   23629846
+#1 (Stop on  exec 1179)   52/$034,  58/$3a
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   23688814
+#1 (Stop on  exec 1179)   53/$035,  21/$15
+.C:1179  C6 FD       DEC $FD        - A:00 X:00 Y:28 SP:ee ..-..IZC   23747808
+>C:00fd  09                         	
+#1 (Stop on  exec 1179)   52/$034,  57/$39
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   23806749
+#1 (Stop on  exec 1179)   52/$034,  57/$39
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   23865717
+#1 (Stop on  exec 1179)   52/$034,  57/$39
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   23924685
+#1 (Stop on  exec 1179)   52/$034,  57/$39
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   23983653
+#1 (Stop on  exec 1179)   52/$034,  57/$39
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   24042621
+>C:00fd  04                         
+#1 (Stop on  exec 1179)   52/$034,  57/$39
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   24101589
+#1 (Stop on  exec 1179)   52/$034,  57/$39
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   24160557
+#1 (Stop on  exec 1179)   52/$034,  57/$39
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   24219525
+#1 (Stop on  exec 1179)   52/$034,  57/$39
+.C:1179  C6 FD       DEC $FD        - A:00 X:F0 Y:28 SP:ee ..-..I..   24278493
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:FF X:F0 Y:28 SP:ee ..-..I.C   24337453
+>C:00fd  ff                         ÿ
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:FE X:F0 Y:28 SP:ee ..-..I.C   24396421
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:FD X:F0 Y:28 SP:ee ..-..I.C   24455389
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:FC X:F0 Y:28 SP:ee ..-..I.C   24514357
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:FB X:F0 Y:28 SP:ee ..-..I.C   24573325
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:FA X:F0 Y:28 SP:ee ..-..I.C   24632293
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:F9 X:F0 Y:28 SP:ee ..-..I.C   24691261
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:F8 X:F0 Y:28 SP:ee ..-..I.C   24750229
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:F7 X:F0 Y:28 SP:ee ..-..I.C   24809197
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:F6 X:F0 Y:28 SP:ee ..-..I.C   24868165
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:F5 X:F0 Y:28 SP:ee ..-..I.C   24927133
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:F4 X:F0 Y:28 SP:ee ..-..I.C   24986101
+>C:00fd  f4                         ô
+>C:00fd  f4                         ô

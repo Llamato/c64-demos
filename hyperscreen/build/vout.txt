@@ -1,0 +1,46 @@
+
+(x64sc:686927): Gtk-WARNING **: 23:43:27.884: Theme parsing error: gtk.css:1048:16: 'border-spacing' is not a valid property name
+Opening monitor command playback file: monText.txt
+Font: registered '/nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/common/C64_Pro_Mono-STYLE.ttf'.
+Font: registered '/nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/common/PetMe1282Y.ttf'.
+Font: registered '/nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/common/PetMe128.ttf'.
+Font: registered '/nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/common/PetMe2X.ttf'.
+Font: registered '/nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/common/PetMe2Y.ttf'.
+Font: registered '/nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/common/PetMe642Y.ttf'.
+Font: registered '/nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/common/PetMe64.ttf'.
+Font: registered '/nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/common/PetMe.ttf'.
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x6b0f4d8f
+Main: command line was: /nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/bin/x64sc -initbreak ready -warp -VICIIextpal -VICIIpalette /nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/C64/colodore.vpl -monlog -monlogname monText3.log -moncommands monText.txt -autostart hyperscreen.prg
+Main: VICE system file directory: '/nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice'.
+Main: VICE system file search path: '/home/tina/.local/share/vice:/nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/bin:/nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice'.
+Sysfile: Loading `/nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/C64/kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `/nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/C64/basic-901226-01.bin'.
+Sysfile: Loading `/nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/C64/chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `/nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/DRIVES/dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS8565" (63 cycles per line, 312 raster lines).
+Window: Chip 'VICII' using GTK3 backend 'OpenGL'.
+OpenGL: Obtained OpenGL 4.6 context  
+OpenGL: Loading vertex shader: /nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/GLSL/viewport.vert
+OpenGL: Loading fragment shader: /nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/GLSL/builtin.frag
+OpenGL: Loading vertex shader: /nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/GLSL/viewport.vert
+OpenGL: Loading fragment shader: /nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/GLSL/builtin-interlaced.frag
+OpenGL: Loading vertex shader: /nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/GLSL/viewport.vert
+OpenGL: Loading fragment shader: /nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/GLSL/bicubic.frag
+OpenGL: Loading vertex shader: /nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/GLSL/viewport.vert
+OpenGL: Loading fragment shader: /nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/GLSL/bicubic-interlaced.frag
+Palette: Loading palette `/nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/C64/colodore.vpl'.
+Palette: Loading palette `/nix/store/104z0k67vx9yq9ax4pxpls0iddws01rx-vice-3.10/share/vice/C64/colodore.vpl'.
+Sound: Available sound devices: pulse alsa dummy dump fs wav voc iff aiff soundmovie
+evdev Joystick: Initializing Linux evdev joystick driver.
+Joystick: Warning - Failed to open `/home/tina/.config/vice/gtk3-joymap-C64SC.vjm'.
+Joystick: Warning - using minimal default mapping.
+Keymap: Loading keymap `/nix/st

@@ -1,0 +1,244 @@
+break 115a
+g $1000
+clear 1
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-520.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-521.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-522.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-523.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-524.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-525.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-526.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-527.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-528.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-529.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-530.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-531.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-532.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-533.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-534.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-535.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-536.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-537.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-538.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-539.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-540.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-541.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-542.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-543.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-544.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-545.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-546.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-547.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-548.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-549.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-550.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-551.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-552.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-553.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-554.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-555.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-556.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-557.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-558.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-559.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-560.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-561.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-562.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-563.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-564.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-565.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-566.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-567.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-568.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-569.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-570.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-571.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-572.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-573.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-574.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-575.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-576.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-577.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-578.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-579.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-580.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-581.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-582.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-583.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-584.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-585.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-586.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-587.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-588.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-589.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-590.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-591.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-592.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-593.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-594.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-595.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-596.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-597.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-598.png" 2
+g
+m $d001 $d001
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/wp-599.png" 2
+quit

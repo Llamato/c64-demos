@@ -1,0 +1,244 @@
+break 115a
+g $1000
+clear 1
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-340.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-341.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-342.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-343.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-344.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-345.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-346.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-347.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-348.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-349.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-350.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-351.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-352.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-353.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-354.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-355.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-356.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-357.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-358.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-359.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-360.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-361.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-362.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-363.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-364.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-365.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-366.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-367.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-368.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-369.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-370.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-371.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-372.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-373.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-374.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-375.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-376.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-377.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-378.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-379.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-380.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-381.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-382.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-383.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-384.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-385.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-386.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-387.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-388.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-389.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-390.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-391.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-392.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-393.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-394.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-395.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-396.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-397.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-398.png" 2
+g
+m $d001
+m $d015
+scrsh "/home/tina/git/c64-demos/hyperscreen/build/w5-399.png" 2
+quit

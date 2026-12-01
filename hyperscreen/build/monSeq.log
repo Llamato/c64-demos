@@ -1,0 +1,42 @@
+BREAK: 1  C:$1179  (Stop on exec)
+#1 (Stop on  exec 1179)   52/$034,  48/$30
+.C:1179  C6 FD       DEC $FD        - A:C8 X:F0 Y:28 SP:ee ..-..I.C   12445572
+ERROR -- Wrong syntax:
+  clear 1
+        ^
+>C:d001  c8                                                   È
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:C7 X:F0 Y:28 SP:ee ..-..I.C   12504541
+>C:d001  c7                                                   Ç
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:C6 X:F0 Y:28 SP:ee ..-..I.C   12563509
+>C:d001  c6                                                   Æ
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:C5 X:F0 Y:28 SP:ee ..-..I.C   12622477
+>C:d001  c5                                                   Å
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:C4 X:F0 Y:28 SP:ee ..-..I.C   12681445
+>C:d001  c4                         Ä
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:C3 X:F0 Y:28 SP:ee ..-..I.C   12740413
+>C:d001  c3                         Ã
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:C2 X:F0 Y:28 SP:ee ..-..I.C   12799381
+>C:d001  c2                         Â
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:C1 X:F0 Y:28 SP:ee ..-..I.C   12858349
+>C:d001  c1                         Á
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:C0 X:F0 Y:28 SP:ee ..-..I.C   12917317
+>C:d001  c0                         À
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:BF X:F0 Y:28 SP:ee ..-..I.C   12976285
+>C:d001  bf                         ¿
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:BE X:F0 Y:28 SP:ee ..-..I.C   13035253
+>C:d001  be                         ¾
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:BD X:F0 Y:28 SP:ee ..-..I.C   13094221
+>C:d001  bd                         ½
+#1 (Stop on  exec 1179)   52/$034,  49/$31
+.C:1179  C6 FD       DEC $FD        - A:BC X:F0 Y:28 SP:ee ..-..I.C   13153189
