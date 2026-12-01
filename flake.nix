@@ -57,6 +57,7 @@
           sidplayer = cbmNix.buildAcmePrg;
           kneedeepin2d = cbmNix.buildAcmePrg;
           smoothscrolling = cbmNix.buildAcmePrg;
+          hyperscreen = cbmNix.buildAcmePrg;
           petscii = cbmNix.buildAcmePrg;
           charsets = [
             cbmNix.buildAcmePrg

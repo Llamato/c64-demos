@@ -1,0 +1,32 @@
+# black
+00 00 00
+# white
+ff ff ff
+# red
+ff 00 00
+# cyan
+00 ff ff
+# purple
+ff 00 ff
+# green
+00 ff 00
+# blue
+00 00 ff
+# yellow
+ff ff 00
+# orange
+ff 80 00
+# brown
+80 40 00
+# pink
+ff 80 80
+# light gray
+a0 a0 a0
+# dark gray
+40 40 40
+# light green
+80 ff 80
+# light blue
+80 80 ff
+# gray
+80 80 80

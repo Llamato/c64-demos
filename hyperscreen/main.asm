@@ -52,7 +52,7 @@ vicBackgroundColor0Register = $d021
 vicSprite0ColorRegister = $d027
 vicSprite0XRegister = $d000
 vicSprite0YRegister = $d001
-vicSprite0DataRegister = $d400
+vicSprite0PointerRegister = $07f8   ; sprite 0 bitmap pointer (bitmap/64)
 
 ; --- CIA registers ---
 cia1ControlRegister = $dc0d
@@ -67,10 +67,11 @@ kernelIrqVector = $0314
 
 ; --- C64 memory ---
 screen = $0400
-colorRam = $0800
+colorRam = $d800            ; the CPU sees the VIC color ram at $d800-$dbff
 screenColumns = 40
 screenRows = 25
 idleGraphicsByte = $3fff
+spriteBitmap = $3000      ; where the rocket bitmap is copied to (VIC bank 0)
 
 ; --- Demo constants ---
 rselBit = $08        ; bit 3 of $d011
@@ -83,9 +84,9 @@ idlePatternCount = 8
 vicColorBlack = 0
 vicColorWhite = 1
 vicColorRed = 2
-vicColorYellow = 6
-vicColorDarkGray = 12
-vicColorLightBlue = 13
+vicColorYellow = 7            ; 6 is blue
+vicColorDarkGray = 11         ; 12 is medium gray
+vicColorLightBlue = 14        ; 13 would be light green
 
 ; --- zeropage registers ---
 dpLo = $f0              ; low byte of the destination screen line pointer
@@ -111,28 +112,24 @@ init:
 ; clear the screen (removes the BASIC boot screen)
     jsr basicCls
 
-; After boot the VIC reads the screen at $0400 but the character set
-; from $1000 - Char ROM 1, where our program code just overwrote the
-; ROM. Keep the screen at $0400 (bit 4 = A10) and point the character
-; set at Char ROM 0 in $0000 (CB13-CB11 = 000) instead.
-    +poke vicScreenBaseRegister, $10
-
+; Point the screen at $0400 and keep the charset on the character ROM.
+; $15 matches the power-on value: screen base = ($d018 >> 4) * $0400.
+    +poke vicScreenBaseRegister, $15
 ; prime the color ram: black text, red title
     lda #vicColorBlack
     ldx #0
-    ldy #0
+; four pages in one pass: the color ram spans $d800-$dbff
 .colorFill:
     sta colorRam, x
+    sta colorRam+$100, x
+    sta colorRam+$200, x
+    sta colorRam+$300, x
     inx
-    bne .colorFill
-    iny
-    cpy #4
     bne .colorFill
     lda #vicColorRed
     ldx #2*screenColumns
 .titleColor:
     sta colorRam, x
-    sta colorRam+screenColumns, x
     inx
     cpx #4*screenColumns
     bne .titleColor
@@ -142,9 +139,6 @@ init:
 ; bytes, so the 16-bit line pointers come from the tables below.
     ldx #0
 .nextLine:
-    txa
-    asl
-    tax
     lda srcPtr, x
     sta spLo
     lda srcPtr+1, x
@@ -161,7 +155,8 @@ init:
     cpy #screenColumns
     bne .copyLine
     inx
-    cpx #rowTableCount
+    inx                 ; advance two bytes: the tables hold 16-bit pointers
+    cpx #(rowTableCount * 2)
     bne .nextLine
 
 ; colors: the closed border stays dark gray, the "0" pixels of the
@@ -177,28 +172,30 @@ init:
     +poke vicSpriteEnableRegister, 1
     lda #spriteStartRow
     sta spriteRow
+; copy the 63 byte bitmap to $3000 and point sprite 0 at it (bitmap / 64)
     ldx #0
 .spriteDataCopy:
     lda rocketSpriteData, x
-    sta vicSprite0DataRegister, x
+    sta spriteBitmap, x
     inx
     cpx #63
     bne .spriteDataCopy
-
+    +poke vicSprite0PointerRegister, (spriteBitmap / 64)
 ; set up the raster interrupt
     sei ; disable interrupts globally
 ; disable the CIAs
     lda #$7f ; everything except the highest bit
     sta cia1ControlRegister
     sta cia2ControlRegister
-; clear bit 7 of $d011 (raster compare bit 8) so that $d012 = 50 means line 50
+; clear RST8, bit 7 of $d011 (the 9th bit of the raster compare value).
     lda vicScreenControl1Register
-    and #%01111111
+    and #%01111111 ; clear RST8 = bit 7 (bit 8 of the raster compare)
     sta vicScreenControl1Register
     +poke vicRasterInterruptScanlineSelectRegister, rasterSet25LineBorder
 ; point the kernel IRQ vector at our ISR
     +ldi16 kernelIrqVector, rasterISR
-; enable the raster interrupt
+; clear any pending interrupt flags, then enable the raster interrupt
+    +poke vicAcknowledgeInterruptRegister, $ff
     lda vicInterruptControlRegister
     ora #$01 ; set the raster interrupt enable bit to 1
     sta vicInterruptControlRegister
@@ -249,7 +246,6 @@ rasterISR:
     jsr updateSpriteRow
     +poke vicRasterInterruptScanlineSelectRegister, rasterSet25LineBorder
 .returnFromInterrupt:
-    +ldi16 kernelIrqVector, rasterISR
     cli
     jmp kernelRestoreRegistersAndReturnFromInterruptRoutine
 

@@ -1,0 +1,5 @@
+warning: Git tree '/home/tina/git/c64-demos' is dirty
+this derivation will be built:
+  /nix/store/d38hb3zgpcanagbfy2iqbascdxxyd3ig-hyperscreen-checks.drv
+building '/nix/store/d38hb3zgpcanagbfy2iqbascdxxyd3ig-hyperscreen-checks.drv'...
+/nix/store/9z76ym0hsy783y0dl2r356x94z4cc8fi-hyperscreen-checks

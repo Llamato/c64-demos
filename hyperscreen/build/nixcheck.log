@@ -1,0 +1,52 @@
+warning: Git tree '/home/tina/git/c64-demos' is dirty
+these 3 derivations will be built:
+  /nix/store/6219sk522dw9ik3867l2anj8gbcmrhb5-vice-3.10.drv
+  /nix/store/xfmc069lc5lzf6snpbbqidwpch7a5nqr-printoutMatchesInput.drv
+  /nix/store/gqa1hz5h729psx3yfcag3i4vmxxi7syz-printing-checks.drv
+building '/nix/store/xfmc069lc5lzf6snpbbqidwpch7a5nqr-printoutMatchesInput.drv'...
+error: Cannot build '/nix/store/xfmc069lc5lzf6snpbbqidwpch7a5nqr-printoutMatchesInput.drv'.
+       Reason: builder failed with exit code 124.
+       Output paths:
+         /nix/store/hq8s6vf06fb8fj5rndqw9pxasc8xfq5i-printoutMatchesInput
+       Last 35 log lines:
+       > Monitor playback command: al C:080b .next_line
+       > Monitor playback command: al C:096a .endProgram
+       > Monitor playback command: al C:090b .readLoop
+       > Monitor playback command: al C:0977 .readFromText
+       > Monitor playback command: al C:0943 .writeLoopHeader
+       > Monitor playback command: al C:0947 .writeLoopBody
+       > Monitor playback command: al C:0974 .holdAndCatchFire
+       > Monitor playback command: al C:099b .printerTestString
+       > Monitor playback command: al C:0969 .doneWriting
+       > Monitor playback command: al C:0983 .diskDrivePrompt
+       > Monitor playback command: al C:09b7 .filenameContainer
+       > Closed monitor command playback file: /nix/store/spdvhbhacgs96axnmww9l27whqxmdzz1-printing-debug/printing.vicelabels
+       > Monitor playback command: until .holdAndCatchFire
+       > Monitor: UNTIL:
+       > Monitor: 1  C:$0974
+       > Monitor:   (Stop on
+       > Monitor:  exec
+       > Monitor: )
+       > Monitor:
+       >
+       > VSync: Sync reset
+       > AUTOSTART: Loading program '*'
+       > AUTOSTART: Entered ROM at $e5cf
+       > AUTOSTART: Searching for ...
+       > AUTOSTART: Loading
+       > AUTOSTART: Entered ROM at $ea21
+       > AUTOSTART: Ready
+       > AUTOSTART: Starting program.
+       > AUTOSTART: Restoring FileSystemDevice8 to 1.
+       > AUTOSTART: Restoring FSDevice8ConvertP00 to 1.
+       > AUTOSTART: Restoring FSDeviceLongNames to 0.
+       > AUTOSTART: Done.
+       > Serial Interface: Error - Flush printer #4,7 while closed - ignoring.
+       > Serial Interface: Error - Flush printer #4,7 while closed - ignoring.
+       > Serial Interface: Auto-opening printer #4,7.
+       For full logs, run:
+         nix log /nix/store/xfmc069lc5lzf6snpbbqidwpch7a5nqr-printoutMatchesInput.drv
+error: Cannot build '/nix/store/gqa1hz5h729psx3yfcag3i4vmxxi7syz-printing-checks.drv'.
+       Reason: 1 dependency failed.
+       Output paths:
+         /nix/store/66qsb8f56jgaj4pfhyz1wmf32qmpsv11-printing-checks
