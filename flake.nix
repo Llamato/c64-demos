@@ -59,6 +59,7 @@
           smoothscrolling = cbmNix.buildAcmePrg;
           hyperscreen = cbmNix.buildAcmePrg;
           petscii = cbmNix.buildAcmePrg;
+          sidcomposing = cbmNix.buildAcmePrg;
           charsets = [
             cbmNix.buildAcmePrg
             cbmNix.buildBasicPrgs
@@ -199,12 +200,31 @@
               cc = default ++ [ pkgs.llvm-mos-sdk ];
             };
           in
-          builtins.mapAttrs (
+          (builtins.mapAttrs (
             _: packages:
             pkgs.mkShell {
               packages = packages;
             }
-          ) packagesByDevShell;
+          ) packagesByDevShell) // {
+            pi = pkgs.mkShell {                                                                   
+              packages = with pkgs; [                                                             
+                pi-coding-agent                                                                   
+                nodejs                                                                                                          
+                fsv                                                                                                             
+              ];                                                                                                                
+              shellHook = ''                                                                                                    
+                pi install npm:pi-strata                                                                                        
+                pi install npm:pi-llama-cpp                                                                                     
+                pi install npm:pi-local-token-costs                                                                             
+                #pi install npm:pi-ssh-remote                                                                                   
+                pi install npm:pi-web-access                                                                                   
+                pi install npm:pi-better-edit                                                                                  
+                pi install npm:pi-token-speed                                                                                  
+                pi install npm:pi-session-import                                                                               
+                pi install npm:@observal/pi-insights                                                                           
+              '';                                                                                                              
+            };
+          };
       }
     );
 }
