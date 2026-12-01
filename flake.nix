@@ -3,7 +3,7 @@
 
   inputs = {
     nixpkgs = {
-      url = "github:NixOs/nixpkgs/nixos-26.05";
+      url = "github:NixOs/nixpkgs/nixpkgs-unstable";
       flake = false;
     };
     flake-utils = {
@@ -14,7 +14,6 @@
     };
     dotfiles-llamato = {
       url = "github:llamato/dotfiles";
-      flake = true;
     };
   };
 
@@ -59,7 +58,7 @@
           smoothscrolling = cbmNix.buildAcmePrg;
           hyperscreen = cbmNix.buildAcmePrg;
           petscii = cbmNix.buildAcmePrg;
-          sidcomposing = cbmNix.buildAcmePrg;
+          #sidcomposing = cbmNix.buildAcmePrg;
           charsets = [
             cbmNix.buildAcmePrg
             cbmNix.buildBasicPrgs
@@ -212,17 +211,15 @@
                 nodejs                                                                                                          
                 fsv                                                                                                             
               ];                                                                                                                
-              shellHook = ''                                                                                                    
-                pi install npm:pi-strata                                                                                        
-                pi install npm:pi-llama-cpp                                                                                     
-                pi install npm:pi-local-token-costs                                                                             
-                #pi install npm:pi-ssh-remote                                                                                   
-                pi install npm:pi-web-access                                                                                   
-                pi install npm:pi-better-edit                                                                                  
-                pi install npm:pi-token-speed                                                                                  
-                pi install npm:pi-session-import                                                                               
-                pi install npm:@observal/pi-insights                                                                           
-              '';                                                                                                              
+              shellHook = ''
+                pi install npm:pi-llama-cpp
+                pi install npm:pi-local-token-costs
+                #pi install npm:pi-ssh-remote
+                pi install npm:pi-web-access
+                pi install npm:pi-better-edit
+                pi install npm:pi-token-speed
+                pi install npm:pi-session-import
+              '';
             };
           };
       }
