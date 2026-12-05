@@ -208,8 +208,7 @@
             pi = pkgs.mkShell {                                                                   
               packages = with pkgs; [                                                             
                 pi-coding-agent                                                                   
-                nodejs                                                                                                          
-                fsv                                                                                                             
+                nodejs                                                                                                                                                                                                                      
               ];                                                                                                                
               shellHook = ''
                 pi install npm:pi-llama-cpp
