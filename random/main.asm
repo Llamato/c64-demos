@@ -3,7 +3,7 @@ midSquareEnable = 1
 lfsr8enable = 1
 lfsr16enable = 1
 ressedAfter = 256 ;pulled random values
-reseedSidEnable = 1
+reseedSidEnable = 0
 reseedJoystickEnable = 0
 
 
@@ -266,6 +266,16 @@ next_line:
   }
 }
 
+!macro reseedFrom .seed {
+  +mov midSqState, .seed
+  +mov lfsr8state, midSqState
+  +mov lfsr16state, midSqState
+  lda midSqState
+  eor lfsr16state
+  ora #$80 ;an all zero state as would occur when high byte is zero due to propagation, would collabse.
+  sta lfsr16state+1
+}
+
 ;Conecptual constants
 wordLength = 2  ; 2 bytes = 16 bits
 dwordLength = 4 ; 4 bytes = 32 bits
@@ -368,27 +378,20 @@ sta vicMemoryPointersRegister
   bne .loop
 }
 
+initialSeeding:
+!if (reseedJoystickEnable == 0) & (reseedSidEnable == 0) {
+ +reseedFrom sidVoice3ValueRegister
+}
+
 reseedSid:
 !if reseedSidEnable == 1 {
-  +mov midSqState, sidVoice3ValueRegister
-  +mov lfsr8state, midSqState
-  +mov lfsr16state, sidVoice3ValueRegister ;low byte of the 16 bit state from the first noise read
-  lda sidVoice3ValueRegister ;high byte from a second noise read
-  eor lfsr16state
-  ora #$80 ;an all zero state is a fixed point of every lfsr, so pin bit 15
-  sta lfsr16state+1
+  +reseedFrom sidVoice3ValueRegister
   jmp apploop
 }
 
-!if reseedJoystickEnable == 1 {
 reseedJoystick:
-  +mov midSqState, ciaJoystick2register
-  +mov lfsr8state, ciaJoystick2register
-  +mov lfsr16state, ciaJoystick2register
-  lda ciaJoystick2register
-  eor lfsr16state
-  ora #$80 ;keep the state non zero
-  sta lfsr16state+1
+!if reseedJoystickEnable == 1 {
+  +reseedFrom ciaJoystick2register
   jmp apploop
 }
 
