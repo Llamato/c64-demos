@@ -4,7 +4,7 @@ lfsr8enable = 1
 lfsr16enable = 1
 ressedAfter = 256 ;pulled random values
 reseedSidEnable = 0
-reseedJoystickEnable = 0
+reseedJoystickEnable = 1
 
 
 *=$0801           ; Standard BASIC start memory for C64 ($0801 is 2049)
