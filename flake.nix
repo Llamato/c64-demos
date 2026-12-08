@@ -71,6 +71,7 @@
             cbmNix.buildAcmePrg
             cbmNix.buildBasicPrgs
           ];
+          d418samples = cbmNix.buildAcmePrg;
         };
 
         findDemoArtifactCommandFor =
