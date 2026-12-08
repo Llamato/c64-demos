@@ -2,7 +2,7 @@
   description = "development environment for c64 assembly applications using acme assembler";
 
   inputs = {
-    nixpkgs.url = "github:NixOs/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOs/nixpkgs/nixos-26.11";
     flake-utils = {
       url = "github:numtide/flake-utils";
     };
@@ -99,7 +99,7 @@
                 acme
                 psid
                 vchar64
-                multipaint
+                #multipaint
               ];
               cc = default ++ [ llvm-mos-sdk ];
 
