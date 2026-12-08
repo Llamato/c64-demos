@@ -17,32 +17,48 @@ spriteWidth = 24
 spriteHeight = 21
 spriteBlockSize = 64
 
+;Software constants
+cursorSpriteBlock = 128
+previousMousePositionX = $c000 ;$c000:c001
+previousMousePositionY = $c002
+
+;Hardware registers
 sidADC0 = $d419 ;Mouse x axis position can be read here 
 sidADC1 = $d41a ;Mouse y axis position can be read here
 vicSpritesPositionXhighRegister = $d010
 vicSpriteEnableRegister = $d015
 vicSpriteDoubleHeightRegister = $d017
+vicInterruptControlRegister = $d019
 vicSpriteDoubleWidthRegister = $d01d
 vicSprite0positionXregister = $d000
 vicSprite0positionYregister = $d001
 vicSprite0bitmapBlockPointerRegister = $07f8
 
-;Software constants
-cursorSpriteBlock = 128
+;Kernel routines
+kernelRestoreRegistersAndReturnFromInterruptRoutine = $ea81
 
 ;Memory mapping
 r0 = 251
 r1 = 252
 r2 = 253
 r3 = 254
-previousMousePositionX = $c000 ;$c000:c001
-previousMousePositionY = $c002
 
 ;Macros
 !macro poke .addr, .value {
     lda #.value
     sta .addr
 }
+
+!macro ldi16 .addr, .value {
+    +poke .addr, <.value
+    +poke .addr+1, >.value
+}
+
+rExtra = $02
+r0 = $fb
+r1 = $fc
+r2 = $fd
+r3 = $fe
 
 *=$080d
 init:
@@ -53,14 +69,35 @@ init:
 +poke vicSpriteDoubleHeightRegister, 0 ;Turn double height off for all sprites
 +poke vicSpriteEnableRegister, 1 ;Enable mouse cursor
 
+;Position Mouse cursor in the center of the screen.
+lda 184
+sta vicSprite0positionXregister
+sta r0
+lda 150
+sta vicSprite0positionYregister
+sta r1
+
 main:
 ;Read mouse axis
-ldx sidADC0
-ldy sidADC1
-stx vicSprite0positionXregister
-sty vicSprite0positionYregister
+sec
+sbc r0
+sta vicSprite0positionXregister
+sta r0
+tya
+clc
+adc r1
+sta vicSprite0positionYregister
+sta r1
 
-jmp main
+busywait:
+lda $d012
+bne busywait
+jmp main 
+
+rasterISR:
++poke $d019, $01
+
+jsr kernelRestoreRegistersAndReturnFromInterruptRoutine
 
 *=cursorSpriteBlock * spriteBlockSize
 cursorSprite:

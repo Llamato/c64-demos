@@ -60,7 +60,6 @@ kernelLastUsedIoId = $ba
 kernelSaveDataStartPointer = $fb ;$fb:$fc
 kernelIrqVector = $0314 ;$0314-0315
 
-
 ;Kernel rotines
 kernelIrqHandler = $ea31
 kernelRestoreRegistersAndReturnFromInterruptRoutine = $ea81
