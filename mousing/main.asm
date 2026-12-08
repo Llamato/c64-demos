@@ -32,6 +32,7 @@ vicInterruptControlRegister = $d019
 vicSpriteDoubleWidthRegister = $d01d
 vicSprite0positionXregister = $d000
 vicSprite0positionYregister = $d001
+cia1portA = $dc00 ;Bit 6 = Control port 1 paddles selected, Bit 7 = Control port 2 paddels selected.
 vicSprite0bitmapBlockPointerRegister = $07f8
 
 ;Kernel routines
@@ -70,34 +71,31 @@ init:
 +poke vicSpriteEnableRegister, 1 ;Enable mouse cursor
 
 ;Position Mouse cursor in the center of the screen.
-lda 184
+lda #184
 sta vicSprite0positionXregister
 sta r0
-lda 150
+lda #150
 sta vicSprite0positionYregister
 sta r1
 
+;Select control port 2 for adc input
+lda cia1portA
+and #%00111111
+ora #%01000000
+sta cia1portA
+
 main:
-;Read mouse axis
+lda sidADC0
+sta rExtra
 sec
 sbc r0
-sta vicSprite0positionXregister
+lda rExtra
 sta r0
-tya
-clc
-adc r1
-sta vicSprite0positionYregister
-sta r1
 
 busywait:
 lda $d012
 bne busywait
 jmp main 
-
-rasterISR:
-+poke $d019, $01
-
-jsr kernelRestoreRegistersAndReturnFromInterruptRoutine
 
 *=cursorSpriteBlock * spriteBlockSize
 cursorSprite:
