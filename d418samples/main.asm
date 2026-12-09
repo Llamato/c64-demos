@@ -1,5 +1,14 @@
 ; D418 4 bit sample demo by Julia
 
+; This method works much better on old SIDs (6581) so if it sounds rather quiet
+; for you, that's probably why. If you're using VICE, just open the settings
+; and set "Audio / SID / SID engine and model" to 6581.
+; So it's not a particularly universal method, but it's easy to explain ...
+; (well, "easy" in comparison to the other methods)
+
+; check this out to hear what this method sounds like at its best:
+; https://youtu.be/E_JC1obVwrE ("Dirty '64" by Reed)
+
 *= $0801
 
 ; --- BASIC Upstart Stub (10 SYS 2061) ---
@@ -107,7 +116,7 @@ nmi:
     bit $dd0d
 
     pla ; restore A
-    rti ; and return (RTI != RTS, RTI also restores)
+    rti ; and return (RTI != RTS, RTI also restores the CPU's flags)
 
 
 
