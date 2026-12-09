@@ -72,6 +72,7 @@
             cbmNix.buildBasicPrgs
           ];
           d418samples = cbmNix.buildAcmePrg;
+          testbitpulsesamples = cbmNix.buildAcmePrg;
         };
 
         findDemoArtifactCommandFor =
