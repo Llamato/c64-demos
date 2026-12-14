@@ -98,8 +98,8 @@ r4 = $c000 ;mouseY
     cmp #$20
     bcc .positive
     ora #$c0
-    ldy #$ff                ; Sign-extension byte for negative
-    bne .apply              ; Always branches (Y = $FF != 0)
+    ldy #$ff ;Sign-extension byte for negative
+    bne .apply ;Branch always taken
 .positive:
     ldy #$00
 .apply:
