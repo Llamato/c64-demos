@@ -55,6 +55,9 @@
           kneedeepin2d = cbmNix.buildAcmePrg;
           smoothscrolling = cbmNix.buildAcmePrg;
           petscii = cbmNix.buildAcmePrg;
+          d418samples = cbmNix.buildAcmePrg;
+          testbitpulsesamples = cbmNix.buildAcmePrg;
+          mousing = cbmNix.buildAcmePrg;
           charsets = [
             cbmNix.buildAcmePrg
             cbmNix.buildBasicPrgs
@@ -68,8 +71,6 @@
             cbmNix.buildAcmePrg
             cbmNix.buildBasicPrgs
           ];
-          d418samples = cbmNix.buildAcmePrg;
-          testbitpulsesamples = cbmNix.buildAcmePrg;
         };
 
         findDemoArtifactCommandFor =
