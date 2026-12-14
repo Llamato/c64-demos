@@ -53,10 +53,11 @@ kernelRestoreRegistersAndReturnFromInterruptRoutine = $ea81
 
 ;Memory mapping
 rExtra = $02
-r0 = $fb
-r1 = $fc
-r2 = $fd
-r3 = $fe
+r0 = $fb ;oldPotX
+r1 = $fc ;mouseXlow
+r2 = $fd ;mouseXhigh
+r3 = $fe ;oldPotY
+r4 = $c000 ;mouseY
 
 ;Macros
 !macro poke .addr, .value {
@@ -88,47 +89,45 @@ r3 = $fe
 }
 
 !macro processMouseAxis .potInput, .potTemp, .axisByteCount, .invertAxis, .posOutput {
-;Read POTX and compute 6-bit delta
-    lda .potInput ;A = currentMouseValue
-    tax ;X = currentMouseValue
+    lda .potInput
+    tax
     sec
-    sbc .potTemp ;A = currentMouseValue - oldPotX = delta
-    stx .potTemp ;oldPotX = currentMouseValue
+    sbc .potTemp
+    stx .potTemp
     and #$3f
-    cmp #$20 ;Negative if bit 5 is set (>= $20)
+    cmp #$20
     bcc .positive
-    ora #$c0 ;Sign-extend to 8-bit negative
-    ldy #$ff 
+    ora #$c0
+    ldy #$ff                ; Sign-extension byte for negative
+    bne .apply              ; Always branches (Y = $FF != 0)
 .positive:
-    ldy #0
+    ldy #$00
 .apply:
-    !if .invertAxis == 0 {
+    !if .invertAxis = 0 {
         clc
-        !if .axisByteCount > 0 {
-            adc .posOutput ;A = delta + currentMousePosition
-            sta .posOutput ;currentMousePosition = currentMousePosition + delta
-            !if .axisByteCount > 1 {
-                !for .currentByte, 1, .axisByteCount-1 {
-                    lda .posOutput+.currentByte
-                    adc #0
-                    sta .posOutput+.currentByte
-                }
+        adc .posOutput
+        sta .posOutput
+        !if .axisByteCount > 1 {
+            sty rExtra
+            !for .currentByte, 1, .axisByteCount-1 {
+                lda .posOutput+.currentByte
+                adc rExtra
+                sta .posOutput+.currentByte
             }
         }
     } else {
         sec
-        !if .axisByteCount > 0 {
-            tax ;X = A = delta
-            lda .posOutput ;A = .posOutput = currentMousePosition
-            stx .posOutput ;.posOutput = X = delta
-            sbc .posOutput ;A = (A - .posOutput) = (currentMousePosition - delta)
-            sta .posOutput ;currentMousePosition = currentMousePosition - delta
-            !if .axisByteCount > 1 {
-                !for .currentByte, 1, .axisByteCount-1 {
-                    lda .posOutput+.currentByte
-                    sbc #0
-                    sta .posOutput+.currentByte
-                }
+        tax
+        lda .posOutput
+        stx .posOutput
+        sbc .posOutput
+        sta .posOutput
+        !if .axisByteCount > 1 {
+            sty $03
+            !for .currentByte, 1, .axisByteCount-1 {
+                lda .posOutput+.currentByte
+                sbc $03
+                sta .posOutput+.currentByte
             }
         }
     }
@@ -139,6 +138,10 @@ init:
     +poke vicSprite0bitmapBlockPointerRegister, cursorSpriteBlock ;Point sprite 0 at cursor bitmap
     +poke vicSpritesPositionXhighRegister, 0
     +poke vicSprite0positionXregister, bitmapScreenWidth / 2 - spriteWidth / 2 ;Position mouse cursor in the middle of the screen
+    sta r1
+    +poke r2, 0
+    +poke vicSprite0positionYregister, bitmapScreenHeight / 2 - spriteHeight / 2
+    sta r4
     +poke vicSpriteDoubleWidthRegister, 0 ;Turn double width off for all sprites
     +poke vicSpriteDoubleHeightRegister, 0 ;Turn double height off for all sprites
     +poke vicSpriteEnableRegister, 1 ;Enable mouse cursor
@@ -166,23 +169,23 @@ init:
     sta vicInterruptControlRegister
     +poke vicRasterInterruptScanlineSelectRegister, 250
     +ldi16 kernelIrqVector, mouse_irq ;Point hardware IRQ vector
-    +initMouseAxis sidADC0, rExtra
-    +initMouseAxis sidADC1, r2
+    +initMouseAxis sidADC0, r0
+    +initMouseAxis sidADC1, r3
     cli
     
 holdAndCatchFire:
 jmp holdAndCatchFire
 
 mouse_irq:
-    +processMouseAxis sidADC0, rExtra, 2, 0, r0
-    +mov vicSprite0positionXregister, r0
-    lda r1
+    +processMouseAxis sidADC0, r0, 2, 0, r1
+    +mov vicSprite0positionXregister, r1
+    lda r2
     eor vicSpritesPositionXhighRegister
     and #1
     eor vicSpritesPositionXhighRegister
     sta vicSpritesPositionXhighRegister
-    +processMouseAxis sidADC1, r2, 1, 1, r3
-    +mov vicSprite0positionYregister, r3
+    +processMouseAxis sidADC1, r3, 1, 1, r4
+    +mov vicSprite0positionYregister, r4
 
 ;Acknowlage and return from interrupt
     asl vicAcknowlageInterruptRegister
