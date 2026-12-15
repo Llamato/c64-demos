@@ -570,16 +570,28 @@
     "nixpkgs_12": {
       "flake": false,
       "locked": {
+<<<<<<< Updated upstream
         "lastModified": 1796020869,
         "narHash": "sha256-jUnXp3BS27F5TjsJ9xoY1wd+FWLFX8XU2AI+4c2gSBo=",
         "owner": "NixOs",
         "repo": "nixpkgs",
         "rev": "7687e73ff4391c39d61e37f5628756e47bfb0cdf",
+=======
+        "lastModified": 1796465000,
+        "narHash": "sha256-XLk/3XG8HewsCup96zvoSelliDgIY5J/uQJTBHFRLLk=",
+        "owner": "NixOs",
+        "repo": "nixpkgs",
+        "rev": "c8885d2a398f53541d10ffc942829889bb43c941",
+>>>>>>> Stashed changes
         "type": "github"
       },
       "original": {
         "owner": "NixOs",
+<<<<<<< Updated upstream
         "ref": "nixpkgs-unstable",
+=======
+        "ref": "nixos-26.11",
+>>>>>>> Stashed changes
         "repo": "nixpkgs",
         "type": "github"
       }

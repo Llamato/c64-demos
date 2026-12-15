@@ -2,10 +2,14 @@
   description = "development environment for c64 assembly applications using acme assembler";
 
   inputs = {
+<<<<<<< Updated upstream
     nixpkgs = {
       url = "github:NixOs/nixpkgs/nixpkgs-unstable";
       flake = false;
     };
+=======
+    nixpkgs.url = "github:NixOs/nixpkgs/nixos-26.11";
+>>>>>>> Stashed changes
     flake-utils = {
       url = "github:numtide/flake-utils";
     };
